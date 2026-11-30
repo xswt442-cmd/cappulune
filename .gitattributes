@@ -1,0 +1,11 @@
+* text=auto eol=lf
+
+# Logo and other raster assets must remain byte-identical.
+*.png binary
+*.webp binary
+*.ico binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.zip binary
+*.svg text eol=lf

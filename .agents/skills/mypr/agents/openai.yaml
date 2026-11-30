@@ -1,0 +1,3 @@
+interface:
+  display_name: "Git writing"
+  short_description: "Write concise Conventional Commits and optional PR descriptions"
