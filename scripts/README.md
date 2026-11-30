@@ -1,3 +1,3 @@
-# Palette tooling
+# 配色工具
 
-`python scripts/generate.py` generates the CSS, Windows Terminal and VS Code ports from the canonical JSON. `python scripts/generate.py --check` verifies that the generated outputs match the source and checks the color names, hex values and RGB metadata. No third-party Python dependencies are required.
+`python scripts/generate.py` 从权威 JSON 生成 CSS、Windows Terminal 和 VS Code 移植文件。`python scripts/generate.py --check` 会检查生成文件是否与源数据一致，并核对颜色名称、十六进制值和 RGB 元数据。不需要第三方 Python 依赖。[English](README.en.md)

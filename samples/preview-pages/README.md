@@ -1,8 +1,8 @@
-# Scene previews
+# 场景预览
 
-On Windows, right-click [start.ps1](start.ps1) and choose **Run with PowerShell**. On macOS/Linux, run `bash start.sh`. The script starts a local server, opens the preview in your default browser, and stops the server when you press Enter in the terminal. It uses the first free port from 9193 down to 9000 and prints the selected URL.
+Windows 下右键 [start.ps1](start.ps1)，选择 **Run with PowerShell**。macOS/Linux 下运行 `bash start.sh`。脚本会启动本地服务器、用默认浏览器打开预览，并在终端按 Enter 后停止服务器。它会从 9193 向下寻找第一个空闲端口，最低到 9000，并打印实际地址。
 
-To start it manually from the repository root:
+也可以在项目根目录手动启动：
 
 ```sh
 python -m http.server 9193
@@ -10,12 +10,12 @@ python -m http.server 9193
 python3 -m http.server 9193
 ```
 
-Then visit `http://localhost:9193/samples/preview-pages/` (adjust the port if you chose another one):
+然后访问 `http://localhost:9193/samples/preview-pages/`（手动选择其他端口时请相应调整）：
 
-- [index.html](index.html) — a conventional product interface.
-- [agent.html](agent.html) — an Agent conversation with tool calls and code output.
-- [ide.html](ide.html) — a code editor with file tree, tabs, diagnostics and syntax colors.
+- [index.html](index.html) — 常规产品界面。
+- [agent.html](agent.html) — 包含工具调用和代码输出的 Agent 对话。
+- [ide.html](ide.html) — 带文件树、标签页、诊断信息和语法颜色的代码编辑器。
 
-Use the variant buttons in the header or append `?variant=<slug>` to the URL. Available values come from `palettes/cappulune.json`.
+使用顶部的变体按钮，或在 URL 后追加 `?variant=<slug>`。可用值来自 `palettes/cappulune.json`。
 
-The pages fetch the canonical palette JSON at runtime and derive CSS custom properties from its current colors. The syntax colors in the IDE scene follow the role mapping in `scripts/generate.py`; code text comes from `samples/`. Do not copy hex values into these pages.
+页面在运行时读取权威配色 JSON，并根据当前颜色生成 CSS 自定义属性。IDE 场景的语法颜色遵循 `scripts/generate.py` 的角色映射，代码文本来自 `samples/`。不要在这些页面中复制十六进制色值。[English](README.en.md)

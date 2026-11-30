@@ -6,9 +6,9 @@
 
 [English](README.en.md)
 
-*A sip of warmth, a shade of moonlight.*
+*Cappuccino & Lune*
 
-以卡布奇诺与月色为灵感的暖色配色方案。从柔和的奶白到浓缩咖啡的深棕，为代码、终端和数字空间带来一份暖意。
+
 
 ## Flavors
 
