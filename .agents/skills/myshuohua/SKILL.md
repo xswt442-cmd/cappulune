@@ -1,11 +1,11 @@
 ---
 name: myshuohua
-description: Remove AI-sounding Chinese prose, vague jargon, canned rhetoric and unnatural wording while preserving meaning and the intended voice.
+description: Make Chinese prose sound like normal, natural human writing while preserving meaning and the intended voice.
 ---
 
-# 说人话
+# 学说正常中文话
 
-适用于中文回复、说明、文档与品牌文案。目标是去掉人机感，不是把所有文字改成同一种语气。
+适用于中文回复、说明、文档与品牌文案。目标是去掉人机感，让文字像正常人在说话，不是把所有文字改成同一种语气。
 
 - 说清楚具体对象、动作和结果。能说「生成色板」就不说「实现色彩能力下沉」；不使用自造词、神秘缩写或没有实际含义的行业黑话。
 - 删除套话、空洞总结、夸张评价和机械过渡，例如「在这个背景下」「值得一提的是」「赋能」「打造闭环」。不要用「不是……而是……」强行制造对比。
