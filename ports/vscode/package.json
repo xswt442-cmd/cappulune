@@ -1,0 +1,52 @@
+{
+  "name": "cappulune",
+  "displayName": "Cappulune",
+  "description": "Warm coffee-inspired color themes.",
+  "version": "0.1.0",
+  "publisher": "xswt442-cmd",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xswt442-cmd/cappulune.git"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Cappulune Foam",
+        "uiTheme": "vs",
+        "path": "./themes/foam-color-theme.json"
+      },
+      {
+        "label": "Cappulune Dirty Light",
+        "uiTheme": "vs",
+        "path": "./themes/dirty-light-color-theme.json"
+      },
+      {
+        "label": "Cappulune Dirty Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dirty-dark-color-theme.json"
+      },
+      {
+        "label": "Cappulune Lungo",
+        "uiTheme": "vs-dark",
+        "path": "./themes/lungo-color-theme.json"
+      },
+      {
+        "label": "Cappulune Espresso",
+        "uiTheme": "vs-dark",
+        "path": "./themes/espresso-color-theme.json"
+      },
+      {
+        "label": "Cappulune Ristretto",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ristretto-color-theme.json"
+      }
+    ]
+  }
+}
