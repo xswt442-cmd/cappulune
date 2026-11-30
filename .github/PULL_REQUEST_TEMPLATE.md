@@ -1,7 +1,11 @@
-## Changes
+## What's Changed
 
-<!-- Briefly describe the actual changes. -->
+<!-- Describe the changes and their purpose. -->
 
-## Verification
+## Preview
 
-<!-- List checks actually run. Include swatches or screenshots if useful. -->
+<!-- Add swatches, screenshots or before/after comparisons if useful. Remove otherwise. -->
+
+## Notes
+
+<!-- Relevant checks, compatibility concerns or related issues, if any. -->

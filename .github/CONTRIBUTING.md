@@ -1,7 +1,7 @@
 # Contributing
 
-Discuss palette or brand changes with the maintainer before treating them as official. Keep local experiments out of Git.
+Discuss palette or brand changes with the maintainer before treating them as official. For visual changes, a swatch or screenshot often explains more than a long description.
 
-Use Conventional Commits. Both `dev` and `main` permit direct changes when authorized; pull requests are optional. Include visual evidence when it helps explain a design change.
+Use Conventional Commits. Both main and dev permit direct changes when authorized; pull requests are optional. Report actual checks and limitations.
 
-See [AGENTS.md](../AGENTS.md) for working conventions.
+Keep personal paths, private scripts, credentials and local experiments out of Git. See [AGENTS.md](../AGENTS.md) and the [engineering notes](engineering/README.md).
