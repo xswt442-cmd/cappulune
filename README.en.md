@@ -14,7 +14,7 @@ A warm color palette inspired by cappuccino and moonlight. From soft milk-white 
 
 ![Foam, Dirty Light, Dirty Dark, Lungo, Espresso and Ristretto](assets/palette.svg)
 
-Five flavors, six variants. Dirty comes in light and dark versions. Each palette contains 26 colors, with names inspired by Catppuccin.
+Five flavors, six variants. Dirty comes in light and dark versions. Each palette contains 26 colors.
 
 [Full palette](palettes/cappulune.json) · [Palette notes](palettes/) · [Preview and coding samples](samples/)
 

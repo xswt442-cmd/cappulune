@@ -14,7 +14,7 @@
 
 ![Foam, Dirty Light, Dirty Dark, Lungo, Espresso and Ristretto](assets/palette.svg)
 
-五种风味，六套配色。Dirty 同时提供浅色与深色变体。每套配色包含 26 个颜色，设计参考 Catppuccin 的命名体系。
+五种风味，六套配色。Dirty 同时提供浅色与深色变体。每套配色包含 26 个颜色。
 
 [完整色板](palettes/cappulune.json) · [配色说明](palettes/) · [预览与代码样例](samples/)
 
