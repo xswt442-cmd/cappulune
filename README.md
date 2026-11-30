@@ -6,16 +6,30 @@
 
 [English](README.en.md)
 
-Cappulune 是以卡布奇诺与月色为灵感的暖色配色项目，以奶白、咖啡棕和柔和的暖色为视觉基础。
+*A sip of warmth, a shade of moonlight.*
 
-## 品牌素材
+以卡布奇诺与月色为灵感的暖色配色方案。从柔和的奶白到浓缩咖啡的深棕，为代码、终端和数字空间带来一份暖意。
 
-[Logo](logo/) 提供透明背景的 PNG、无损 WebP 和多尺寸 ICO 文件。原图尺寸为 1254 × 1254 像素。
+## Flavors
 
-## 配色与主题
+![Foam, Dirty Light, Dirty Dark, Lungo, Espresso and Ristretto](assets/palette.svg)
 
-当前仓库尚未发布正式色板或平台主题。
+五种风味，六套配色。Dirty 同时提供浅色与深色变体。每套配色包含 26 个颜色，设计参考 Catppuccin 的命名体系。
 
-## 许可证
+[完整色板](palettes/cappulune.json) · [配色说明](palettes/) · [预览与代码样例](samples/)
 
-[MIT](LICENSE)。
+## Ports
+
+| 平台 | 使用方式 |
+| --- | --- |
+| [VS Code](ports/vscode/) | 本地安装或 Extension Development Host 预览 |
+| [Windows Terminal](ports/windows-terminal/) | 导入配色方案 |
+| [CSS](ports/css/) | 直接引入 CSS 变量 |
+
+VS Code 扩展尚未发布到 Marketplace。浅色变体部分强调色的对比度低于 4.5:1，当前保留设计原色。
+
+## Links
+
+[Changelog](CHANGELOG.md) · [Contributing](.github/CONTRIBUTING.md) · [Logo](logo/)
+
+[MIT License](LICENSE)
