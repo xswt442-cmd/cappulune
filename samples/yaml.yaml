@@ -1,0 +1,8 @@
+# A cup configuration
+name: Cappulune
+flavor: dirty
+shots: 2
+warm: true
+notes:
+  - coffee
+  - moonlight

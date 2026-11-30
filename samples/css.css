@@ -1,0 +1,11 @@
+/* A quiet surface */
+.cup {
+  background: var(--cappulune-base);
+  color: var(--cappulune-text);
+  padding: 1.25rem;
+  border-radius: 12px;
+}
+
+.cup:hover {
+  border-color: var(--cappulune-peach);
+}

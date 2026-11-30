@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cappulune — palette preview</title>
+<link rel="stylesheet" href="../ports/css/cappulune.css">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px; background: #ede5d9; color: #403329; font: 15px/1.5 system-ui, sans-serif; }
+header { text-align: center; margin: 0 auto 28px; }
+header img { width: 88px; }
+header h1 { margin: 0; font-size: 2rem; }
+#gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 20px; max-width: 1500px; margin: auto; }
+.theme { color: var(--cappulune-text); background: var(--cappulune-base); border: 1px solid var(--cappulune-surface2); border-radius: 14px; overflow: hidden; }
+.theme h2 { background: var(--cappulune-crust); padding: 12px 20px; margin: 0; font-size: 1.1rem; }
+.inside { padding: 20px; }
+.demo { display: grid; grid-template-columns: 90px 1fr; background: var(--cappulune-mantle); border: 1px solid var(--cappulune-surface1); border-radius: 8px; overflow: hidden; }
+.sidebar { padding: 12px 8px; font-size: 12px; color: var(--cappulune-subtext0); }
+pre { margin: 0; padding: 12px; background: var(--cappulune-base); overflow: auto; font: 12px/1.8 ui-monospace, monospace; }
+.keyword { color: var(--cappulune-mauve); }
+.function { color: var(--cappulune-blue); }
+.string { color: var(--cappulune-green); }
+.number { color: var(--cappulune-peach); }
+.comment { color: var(--cappulune-subtext0); }
+.swatches { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px 6px; margin-top: 20px; }
+.swatch { min-width: 0; font-size: 11px; color: var(--cappulune-text); }
+.swatch span { display: block; height: 30px; border-radius: 5px; border: 1px solid var(--cappulune-surface1); }
+.swatch small { display: block; font-size: 10px; color: var(--cappulune-subtext0); }
+</style>
+</head>
+<body>
+<header><img src="../logo/cappulune-128.png" alt=""><h1>Cappulune</h1><p>Five flavors, six variants.</p></header>
+<main id="gallery"></main>
+<script>
+const variants = {"foam":"Foam","dirty-light":"Dirty Light","dirty-dark":"Dirty Dark","lungo":"Lungo","espresso":"Espresso","ristretto":"Ristretto"};
+const names = "rosewater flamingo pink mauve red maroon peach yellow green teal sky sapphire blue lavender text subtext1 subtext0 overlay2 overlay1 overlay0 surface2 surface1 surface0 base mantle crust".split(" ");
+for (const [slug, name] of Object.entries(variants)) {
+  const card = document.createElement("section");
+  card.className = "theme cappulune-" + slug;
+  card.innerHTML = '<h2>' + name + '</h2><div class="inside"><div class="demo"><aside class="sidebar">EXPLORER<br>coffee.py<br>menu.json</aside><pre><span class="comment"># Quiet hours</span>\n<span class="keyword">def</span> <span class="function">brew</span>():\n  shots = <span class="number">2</span>\n  <span class="keyword">return</span> <span class="string">"Warm coffee"</span></pre></div><div class="swatches"></div></div>';
+  document.querySelector("#gallery").append(card);
+  const styles = getComputedStyle(card);
+  for (const color of names) {
+    const swatch = document.createElement("div");
+    swatch.className = "swatch";
+    const chip = document.createElement("span");
+    const hex = styles.getPropertyValue("--cappulune-" + color).trim();
+    chip.style.background = hex;
+    swatch.append(chip, color);
+    const label = document.createElement("small");
+    label.textContent = hex;
+    swatch.append(label);
+    card.querySelector(".swatches").append(swatch);
+  }
+}
+</script>
+</body>
+</html>
