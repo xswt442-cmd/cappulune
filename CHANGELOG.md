@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v0.0.1
 
 ### What's Changed
 
@@ -11,6 +11,8 @@
 
 ### A Closer Look
 
-![The first six Cappulune variants](assets/palette.svg)
+![The first six Cappulune variants](https://raw.githubusercontent.com/xswt442-cmd/cappulune/v0.0.1/assets/palette.svg)
 
-See the [samples](samples/) for an interface and syntax preview.
+Download the corresponding file from this release and follow the installation instructions for [VS Code](https://github.com/xswt442-cmd/cappulune/tree/v0.0.1/ports/vscode), [Windows Terminal](https://github.com/xswt442-cmd/cappulune/tree/v0.0.1/ports/windows-terminal), or [CSS](https://github.com/xswt442-cmd/cappulune/tree/v0.0.1/ports/css). The palette JSON contains the source values for all six variants.
+
+Some accents in the light variants have a contrast ratio below 4.5:1 against the base color.

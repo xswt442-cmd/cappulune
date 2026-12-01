@@ -18,16 +18,15 @@ code --extensionDevelopmentPath="$PWD/ports/vscode" samples
 
 在 Extension Development Host 中打开 **Preferences: Color Theme**（Ctrl+K Ctrl+T），选择 Cappulune 主题。[样例](../../samples/)包含语法示例。
 
-## 本地安装
+## 安装
 
-在此目录中使用 VS Code 扩展打包工具打包（需要 Node.js 和 npm）：
+从 [GitHub 最新发布](https://github.com/xswt442-cmd/cappulune/releases/latest)下载 `cappulune-0.0.1.vsix`。在命令面板中选择 **Extensions: Install from VSIX…**，然后选中下载的文件，也可以运行：
 
 ```sh
-npx --yes @vscode/vsce package --no-dependencies
-code --install-extension cappulune-0.1.0.vsix
+code --install-extension cappulune-0.0.1.vsix
 ```
 
-该扩展包没有发布到 Marketplace。VSIX 是本地构建产物。
+打开 **Preferences: Color Theme**，选择一套 Cappulune 主题。
 
 主题包含工作台颜色、TextMate 作用域、语义 token 和终端颜色。注释使用色板中的 `subtext0` 以保证可读性。浅色主题中部分强调色与底色的对比度低于 4.5:1，颜色按设计保留。
 

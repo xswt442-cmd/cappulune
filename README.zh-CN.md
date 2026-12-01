@@ -41,7 +41,7 @@
 
 | 平台 | 使用方式 |
 | --- | --- |
-| [VS Code](ports/vscode/) | 本地安装或通过 Extension Development Host 预览（暂未上架 Marketplace） |
+| [VS Code](ports/vscode/) | 从[最新发布](https://github.com/xswt442-cmd/cappulune/releases/latest)下载并安装 VSIX |
 | [Windows Terminal](ports/windows-terminal/) | 复制对应风味的 JSON 配色方案导入设置 |
 | [CSS](ports/css/) | 直接引入对应的 CSS 变量表 |
 

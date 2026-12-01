@@ -9,4 +9,10 @@ Cappulune 是设计项目，只附带少量支撑代码。基础设施只在确�
 - Changelog 在 **What's Changed** 下记录用户可感知的改动。**A Closer Look**、截图、兼容性说明等标题按需使用，不强制 Added/Fixed/Improved 分类。
 - 涉及配色时，检查颜色数据、生成文件和真实视觉效果。如实说明限制，不虚构无障碍或平台支持结论。
 
+## 发布
+
+[工作流](../workflows/palette.yml)会核对生成的端口文件、构建站点，并将 VSIX 和色板文件上传到 Actions。发版前，从通过的运行记录下载 VSIX，安装并检查主题。
+
+在[生成器](../../scripts/generate.py)中设置 VS Code 扩展版本，重新生成端口文件，并在[更新日志](../../CHANGELOG.md)中添加版本标题，例如 `## v0.0.1`。发布提交通过 CI 后，推送对应的 tag。工作流会使用该版本的更新日志生成发布说明，并附上 VSIX、Windows Terminal 配色、CSS 和色板 JSON。
+
 仓库入口见 [AGENTS.md](../../AGENTS.md)。[English](README.md)

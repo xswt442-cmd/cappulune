@@ -41,7 +41,7 @@ Five flavors, six variants. `Dirty` comes in both light and dark versions.
 
 | Platform | Usage |
 | --- | --- |
-| [VS Code](ports/vscode/) | Install locally or preview in an Extension Development Host (not on the Marketplace yet) |
+| [VS Code](ports/vscode/) | Install the VSIX from the [latest release](https://github.com/xswt442-cmd/cappulune/releases/latest) |
 | [Windows Terminal](ports/windows-terminal/) | Copy the matching JSON scheme into your settings |
 | [CSS](ports/css/) | Include the matching CSS custom properties |
 
