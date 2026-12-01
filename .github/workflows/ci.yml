@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main, dev]
+  pull_request:
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python scripts/generate.py --check
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - name: Build site
+        working-directory: site
+        run: |
+          npm ci
+          npm run build
+      - name: Package VS Code theme
+        run: |
+          mkdir -p release
+          revision=$(git rev-parse HEAD)
+          cd ports/vscode
+          npx --yes @vscode/vsce@4.1.1 package --no-dependencies --out ../../release/ \
+            --baseContentUrl "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/$revision/ports/vscode"
+      - name: Collect palette assets
+        run: |
+          cp palettes/cappulune.json release/cappulune.json
+          cp ports/css/cappulune.css release/cappulune.css
+          cp ports/windows-terminal/schemes.json release/cappulune-windows-terminal.json
+      - name: Check npm package
+        run: npm pack . --dry-run
+      - uses: actions/upload-artifact@v6
+        with:
+          name: cappulune
+          path: release/
+          if-no-files-found: error

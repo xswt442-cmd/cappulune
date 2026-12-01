@@ -11,8 +11,10 @@ Cappulune 是设计项目，只附带少量支撑代码。基础设施只在确�
 
 ## 发布
 
-[工作流](../workflows/palette.yml)会核对生成的端口文件、构建站点，并将 VSIX 和色板文件上传到 Actions。发版前，从通过的运行记录下载 VSIX，安装并检查主题。
+[CI 工作流](../workflows/ci.yml)会核对生成的端口文件、构建站点、检查 npm 打包，并将 VSIX 和色板文件上传到 Actions。发版前，从通过的运行记录下载 VSIX，安装并检查主题。
 
-在[生成器](../../scripts/generate.py)中设置 VS Code 扩展版本，重新生成端口文件，并在[更新日志](../../CHANGELOG.md)中添加版本标题，例如 `## v0.0.1`。发布提交通过 CI 后，推送对应的 tag。工作流会使用该版本的更新日志生成发布说明，并附上 VSIX、Windows Terminal 配色、CSS 和色板 JSON。
+在[生成器](../../scripts/generate.py)中设置 VS Code 扩展版本，并在 [npm 包清单](../../package.json)中设置相同版本。重新生成端口文件，在[更新日志](../../CHANGELOG.md)中添加版本标题，例如 `## v0.0.1`。发布提交通过 CI 后，推送对应的 tag。[Release 工作流](../workflows/release.yml)会使用该版本的更新日志生成发布说明，并附上 VSIX、Windows Terminal 配色、CSS 和色板 JSON。
+
+在两个平台的 Trusted Publishing 设置中绑定仓库 `xswt442-cmd/cappulune` 和工作流 `publish.yml`，Environment 留空。GitHub Release 公开后，在 `main` 手动运行[平台发布工作流](../workflows/publish.yml)，填 tag 并选择平台。Marketplace 使用 GitHub 上的 VSIX，npm 从 tag 读取并发布包。
 
 仓库入口见 [AGENTS.md](../../AGENTS.md)。[English](README.md)

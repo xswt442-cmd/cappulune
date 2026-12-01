@@ -45,6 +45,8 @@ Five flavors, six variants. `Dirty` comes in both light and dark versions.
 | [Windows Terminal](ports/windows-terminal/) | Copy the matching JSON scheme into your settings |
 | [CSS](ports/css/) | Include the matching CSS custom properties |
 
+Install the palette with `npm install cappulune`. Use `cappulune/cappulune.css` for the CSS variables or `cappulune/palette.json` for the six palettes as data.
+
 > Some accents in the light variants fall below 4.5:1 contrast. The designed colors are retained; check combinations in the actual interface.
 
 ## 🔗 Links

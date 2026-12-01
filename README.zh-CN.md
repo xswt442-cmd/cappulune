@@ -47,6 +47,8 @@
 
 > 浅色变体的部分强调色对比度低于 4.5:1。当前保留设计原色，请在实际界面中检查搭配。
 
+运行 `npm install cappulune` 安装色板。通过 `cappulune/cappulune.css` 引入 CSS 变量，或通过 `cappulune/palette.json` 读取六套色板数据。
+
 ## 🔗 Links
 
 [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](.github/CONTRIBUTING.md) · [Logo](logo/) · [MIT License](LICENSE)

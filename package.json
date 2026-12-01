@@ -1,0 +1,22 @@
+{
+  "name": "cappulune",
+  "version": "0.0.1",
+  "description": "Six coffee-inspired color palettes, available as CSS variables and JSON.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xswt442-cmd/cappulune.git"
+  },
+  "files": [
+    "palettes/cappulune.json",
+    "ports/css/cappulune.css"
+  ],
+  "exports": {
+    "./palette.json": "./palettes/cappulune.json",
+    "./cappulune.css": "./ports/css/cappulune.css"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

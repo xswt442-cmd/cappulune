@@ -1,0 +1,53 @@
+name: GitHub Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    uses: ./.github/workflows/ci.yml
+
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v7
+        with:
+          name: cappulune
+          path: release/
+      - name: Validate release tag and notes
+        run: |
+          extension_version=$(node -p 'require("./ports/vscode/package.json").version')
+          npm_version=$(node -p 'require("./package.json").version')
+          if [[ ! "$GITHUB_REF_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ||
+                "$GITHUB_REF_NAME" != "v$extension_version" ||
+                "$GITHUB_REF_NAME" != "v$npm_version" ]]; then
+            echo "::error::Tag $GITHUB_REF_NAME must match the VS Code ($extension_version) and npm ($npm_version) versions."
+            exit 1
+          fi
+          awk -v tag="$GITHUB_REF_NAME" '
+            /^## / && found { exit }
+            /^## / && $2 == tag { found = 1; next }
+            found { print }
+          ' CHANGELOG.md > release/notes.md
+          if ! grep -q '[^[:space:]]' release/notes.md; then
+            echo "::error::Add a non-empty ## $GITHUB_REF_NAME section to CHANGELOG.md."
+            exit 1
+          fi
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --title "Cappulune $GITHUB_REF_NAME" --notes-file release/notes.md \
+            "release/cappulune-${GITHUB_REF_NAME#v}.vsix" \
+            release/cappulune-windows-terminal.json release/cappulune.css release/cappulune.json
