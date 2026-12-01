@@ -1,6 +1,6 @@
 # Scene previews
 
-On Windows, right-click [start.ps1](start.ps1) and choose **Run with PowerShell**. On macOS/Linux, run `bash start.sh`. The script starts a local server, opens the preview in your default browser, and stops the server when you press Enter in the terminal. It uses the first free port from 9193 down to 9000 and prints the selected URL.
+On Windows, double-click [start.cmd](start.cmd). It runs [start.ps1](start.ps1), starts a local server, opens the preview in your default browser, and stops the server when you press Enter in the terminal. On macOS/Linux, run `bash start.sh`. It uses the first free port from 9193 down to 9000 and prints the selected URL.
 
 To start it manually from the repository root:
 

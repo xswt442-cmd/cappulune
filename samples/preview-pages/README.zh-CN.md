@@ -1,6 +1,6 @@
 # 场景预览
 
-Windows 下右键 [start.ps1](start.ps1)，选择 **Run with PowerShell**。macOS/Linux 下运行 `bash start.sh`。脚本会启动本地服务器、用默认浏览器打开预览，并在终端按 Enter 后停止服务器。它会从 9193 向下寻找第一个空闲端口，最低到 9000，并打印实际地址。
+Windows 下双击 [start.cmd](start.cmd)。它会调用 [start.ps1](start.ps1)，启动本地服务器、用默认浏览器打开预览，并在终端按 Enter 后停止服务器。macOS/Linux 下运行 `bash start.sh`。脚本会从 9193 向下寻找第一个空闲端口，最低到 9000，并打印实际地址。
 
 也可以在项目根目录手动启动：
 
