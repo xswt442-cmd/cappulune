@@ -9,7 +9,7 @@
 <p align="center">
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="#flavors">Flavors</a> ·
-  <a href="samples/preview-pages/">Previews</a> ·
+  <a href="site/">Previews</a> ·
   <a href="#ports">Install</a>
 </p>
 

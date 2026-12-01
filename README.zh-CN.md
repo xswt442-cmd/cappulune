@@ -9,7 +9,7 @@
 <p align="center">
   <a href="README.md">English</a> ·
   <a href="#flavors">风味</a> ·
-  <a href="samples/preview-pages/">预览示例</a> ·
+  <a href="site/">预览示例</a> ·
   <a href="#ports">安装使用</a>
 </p>
 
