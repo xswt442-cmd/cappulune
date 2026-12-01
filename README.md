@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo/cappulune-256.png" alt="Cappulune" width="144">
+  <img src="logo/cappulune-256.png" alt="Cappulune" width="136">
 </p>
 
 <h1 align="center">Cappulune</h1>
@@ -7,23 +7,23 @@
 <p align="center"><em>Cappuccino &amp; Lune</em></p>
 
 <p align="center">
-  <a href="README.en.md">English</a> ·
-  <a href="#flavors">风味</a> ·
-  <a href="samples/preview-pages/">预览示例</a> ·
-  <a href="#ports">安装使用</a>
+  <a href="README.zh-CN.md">简体中文</a> ·
+  <a href="#flavors">Flavors</a> ·
+  <a href="samples/preview-pages/">Previews</a> ·
+  <a href="#ports">Install</a>
 </p>
 
 <p align="center">
-  <a href="#flavors"><img src="https://img.shields.io/badge/FLAVOURS-6%20variants-A8C29F?style=for-the-badge" alt="6 flavors"></a>
-  <a href="#ports"><img src="https://img.shields.io/badge/RELEASE-soon-B4B0CE?style=for-the-badge" alt="Release soon"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-DDAC86?style=for-the-badge" alt="MIT License"></a>
+  <a href="#flavors"><img src="https://img.shields.io/badge/FLAVORS-6%20variants-A8C29F?style=for-the-badge&amp;labelColor=251E1A" alt="6 flavors" height="26"></a>
+  <a href="palettes/cappulune.json"><img src="https://img.shields.io/badge/PALETTE-26%20colors-B4B0CE?style=for-the-badge&amp;labelColor=251E1A" alt="26 colors" height="26"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-DDAC86?style=for-the-badge&amp;labelColor=251E1A" alt="MIT License" height="26"></a>
 </p>
 
-<p align="center"><em>深夜月色，正适合独享一杯温热的卡布奇诺。至于为什么？算了，敬晚安。</em></p>
+<br>
 
 ## 🌙 Intro
 
-`Cappulune` 是一套为深夜与长时间阅读设计的低眩光暖色配色。它从代表“奶泡”的浅米色延伸到代表“浓缩咖啡”的深棕，每套变体都使用同一组 26 个语义色，方便在界面、编辑器和终端之间保持一致。
+`Cappulune` is a low-glare warm palette for late nights and long reading sessions. It moves from milk-foam cream to deep espresso brown, keeping the warmth while reducing sharp glare.
 
 ## ☕ Flavors
 
@@ -31,22 +31,26 @@
   <img src="assets/palette.svg" alt="Cappulune flavors" width="680">
 </p>
 
-五种风味，六套配色；`Dirty` 同时提供浅色与深色变体，每套包含 26 个语义色。每套配色都保留热咖啡的暖意，同时压低长时间阅读时的眩光。
+Five flavors, six variants. `Dirty` comes in both light and dark versions.
 
-- [完整色板](palettes/cappulune.json) — 查看六套配色的全部色值
-- [预览与代码样例](samples/) — 查看不同风味下的界面与代码渲染效果
-- [配色说明](palettes/) — 对比度取舍与用色原则
+- [Full palette](palettes/cappulune.json) — every color value across all six variants
+- [Previews and samples](samples/) — interface and syntax rendering in different flavors
+- [Palette notes](palettes/) — contrast trade-offs and color choices
 
 ## 🧰 Ports
 
-| 平台 | 使用方式 |
+| Platform | Usage |
 | --- | --- |
-| [VS Code](ports/vscode/) | 本地安装或通过 Extension Development Host 预览（暂未上架 Marketplace） |
-| [Windows Terminal](ports/windows-terminal/) | 复制对应风味的 JSON 配色方案导入设置 |
-| [CSS](ports/css/) | 直接引入对应的 CSS 变量表 |
+| [VS Code](ports/vscode/) | Install locally or preview in an Extension Development Host (not on the Marketplace yet) |
+| [Windows Terminal](ports/windows-terminal/) | Copy the matching JSON scheme into your settings |
+| [CSS](ports/css/) | Include the matching CSS custom properties |
 
-> 浅色变体的部分强调色对比度低于 4.5:1。当前保留设计原色，请在实际界面中检查搭配。
+> Some accents in the light variants fall below 4.5:1 contrast. The designed colors are retained; check combinations in the actual interface.
 
 ## 🔗 Links
 
-[CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](.github/CONTRIBUTING.md) · [Logo](logo/) · [MIT License](LICENSE)
+[Changelog](CHANGELOG.md) · [Contributing](.github/CONTRIBUTING.md) · [Logo](logo/) · [MIT License](LICENSE)
+
+<br>
+
+<p align="center"><em>To a good night.</em></p>

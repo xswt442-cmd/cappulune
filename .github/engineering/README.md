@@ -1,12 +1,12 @@
-# 工程约定
+# Engineering notes
 
-Cappulune 是设计项目，只附带少量支撑代码。基础设施只在确实解决问题时添加。
+Cappulune is a design project with a small amount of supporting code. Add infrastructure when it solves a real problem.
 
-- 个人路径、机器专用脚本、凭据、临时实验和 Agent 日志不进入 Git；可移植的项目脚本可以保留。
-- 文档只描述实际设计和已支持的功能。未经维护者批准，不改动已确定的配色和品牌资产。
-- 文档服务于读者。不强制规定层级、翻译、章节数量或文案检查规则。
-- 使用简短的 Conventional Commit。任务获得授权后，可直接推送到 `main` 或 `dev`；PR 可选。
-- Changelog 在 **What's Changed** 下记录用户可感知的改动。**A Closer Look**、截图、兼容性说明等标题按需使用，不强制 Added/Fixed/Improved 分类。
-- 涉及配色时，检查颜色数据、生成文件和真实视觉效果。如实说明限制，不虚构无障碍或平台支持结论。
+- Keep personal paths, machine-specific scripts, credentials, temporary experiments and agent logs out of tracked files. Portable project scripts are welcome.
+- Describe actual designs and supported features. Keep approved colors and brand assets intact unless the maintainer approves a change.
+- Documentation should help its reader. No mandatory hierarchy, translations, section counts or prose linting.
+- Use small Conventional Commits. Direct pushes to main or dev are allowed when authorized; pull requests are optional.
+- Changelog entries describe meaningful user-visible changes under **What's Changed**. Use an optional **A Closer Look**, screenshots, compatibility notes or other headings when useful. No mandatory Added/Fixed/Improved categories.
+- Check color data, generated files and actual visual results when relevant. Report limitations honestly; do not invent accessibility or platform support claims.
 
-仓库入口见 [AGENTS.md](../../AGENTS.md)。[English](README.en.md)
+See [AGENTS.md](../../AGENTS.md) for the repository entry point. [简体中文](README.zh-CN.md)
