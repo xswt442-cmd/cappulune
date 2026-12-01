@@ -14,10 +14,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python scripts/generate.py --check
@@ -61,7 +61,7 @@ jobs:
           cp palettes/cappulune.json release/cappulune.json
           cp ports/css/cappulune.css release/cappulune.css
           cp ports/windows-terminal/schemes.json release/cappulune-windows-terminal.json
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v6
         with:
           name: cappulune
           path: release/
@@ -74,7 +74,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/download-artifact@v5
+      - uses: actions/download-artifact@v7
         with:
           name: cappulune
           path: release/
