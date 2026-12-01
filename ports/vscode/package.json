@@ -3,7 +3,7 @@
   "displayName": "Cappulune",
   "description": "Warm coffee-inspired color themes.",
   "version": "0.0.1",
-  "publisher": "xswt442-cmd",
+  "publisher": "xswt",
   "license": "MIT",
   "engines": {
     "vscode": "^1.80.0"
