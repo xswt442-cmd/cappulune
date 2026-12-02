@@ -24,6 +24,8 @@ def read_palette():
             raise ValueError(f"Invalid mode: {slug}")
         if set(variant["colors"]) != set(ACCENTS + NEUTRALS):
             raise ValueError(f"Unexpected color names: {slug}")
+        if not HEX.fullmatch(variant["commentForeground"]):
+            raise ValueError(f"Invalid comment foreground: {slug}")
         for name, entry in variant["colors"].items():
             value = entry["hex"]
             if not HEX.fullmatch(value):
@@ -51,7 +53,7 @@ def ansi(c, dark):
     return {key: c[role] for key, role in roles.items()}
 
 
-def vscode(name, c, dark):
+def vscode(name, c, dark, syntax, comment):
     # Use the canonical neutrals for selected text and controls in both light and dark modes.
     roles = {
         "foreground": "text", "descriptionForeground": "subtext0", "errorForeground": "red",
@@ -108,21 +110,24 @@ def vscode(name, c, dark):
     colors = {key: c[role] for key, role in roles.items()}
     colors.update({"terminal.ansi" + ("Magenta" if key == "purple" else "BrightMagenta" if key == "brightPurple" else key[0].upper() + key[1:]): value for key, value in ansi(c, dark).items()})
     scopes = [
-        ("Comments", ["comment", "punctuation.definition.comment"], "subtext0"),
-        ("Strings", ["string"], "green"),
+        ("Strings", ["string"], syntax["string"]),
         ("Escape and regex", ["constant.character.escape", "string.regexp"], "teal"),
         ("Numbers", ["constant.numeric"], "peach"),
         ("Constants", ["constant.language", "constant.other", "variable.other.constant"], "pink"),
-        ("Keywords", ["keyword", "storage", "storage.type"], "mauve"),
+        ("Keywords", ["keyword", "storage", "storage.type"], syntax["keyword"]),
         ("Operators", ["keyword.operator"], "sky"),
-        ("Functions", ["entity.name.function", "support.function", "meta.function-call entity.name.function"], "blue"),
-        ("Types", ["entity.name.type", "entity.name.class", "support.type", "support.class"], "yellow"),
+        ("Functions", ["entity.name.function", "support.function", "meta.function-call entity.name.function"], syntax["function"]),
+        ("Types", ["entity.name.type", "entity.name.class", "support.type", "support.class"], syntax["type"]),
         ("Constructors", ["entity.name.function.constructor"], "sapphire"),
         ("Variables", ["variable", "variable.other"], "text"),
         ("Parameters", ["variable.parameter"], "maroon"),
-        ("Properties", ["variable.other.property", "support.variable.property", "meta.object-literal.key"], "lavender"),
-        ("Tags", ["entity.name.tag"], "pink"),
-        ("Attributes", ["entity.other.attribute-name"], "lavender"),
+        ("Properties", ["variable.other.property", "support.variable.property", "meta.object-literal.key",
+                        "support.type.property-name.css"], syntax["property"]),
+        ("CSS class and ID selectors", ["entity.other.attribute-name.class.css", "entity.other.attribute-name.id.css"], syntax["type"]),
+        ("CSS pseudo selectors", ["entity.other.attribute-name.pseudo-class.css", "entity.other.attribute-name.pseudo-element.css"], syntax["keyword"]),
+        ("CSS custom properties", ["variable.css", "variable.argument.css"], "teal"),
+        ("Tags", ["entity.name.tag"], syntax["tag"]),
+        ("Attributes", ["entity.other.attribute-name"], syntax["property"]),
         ("Special", ["punctuation.definition.tag", "punctuation.section.embedded"], "flamingo"),
         ("Invalid", ["invalid"], "red"),
         ("Markdown headings", ["markup.heading"], "blue"),
@@ -133,17 +138,20 @@ def vscode(name, c, dark):
     ]
     tokens = [{"name": label, "scope": scope, "settings": {"foreground": c[role]}} for label, scope, role in scopes]
     tokens += [
+        {"name": "Comments", "scope": ["comment", "punctuation.definition.comment"],
+         "settings": {"foreground": comment, "fontStyle": "bold italic"}},
         {"scope": "markup.bold", "settings": {"fontStyle": "bold"}},
         {"scope": "markup.italic", "settings": {"fontStyle": "italic"}},
     ]
-    semantic = {"class": "yellow", "interface": "yellow", "type": "yellow", "enum": "yellow",
-                "typeParameter": "yellow", "function": "blue", "method": "blue",
-                "parameter": "maroon", "property": "lavender", "variable.readonly": "pink",
+    semantic = {**dict.fromkeys(("class", "interface", "type", "enum", "struct", "typeParameter"), syntax["type"]),
+                "function": syntax["function"], "method": syntax["function"],
+                "parameter": "maroon", "property": syntax["property"], "variable.readonly": "pink",
                 "enumMember": "pink", "namespace": "sapphire", "number": "peach",
-                "string": "green", "keyword": "mauve", "operator": "sky", "comment": "subtext0"}
+                "string": syntax["string"], "keyword": syntax["keyword"], "operator": "sky"}
     return {"name": name, "type": "dark" if dark else "light", "semanticHighlighting": True,
             "colors": colors, "tokenColors": tokens,
-            "semanticTokenColors": {k: c[v] for k, v in semantic.items()}}
+            "semanticTokenColors": {**{k: c[v] for k, v in semantic.items()},
+                                    "comment": {"foreground": comment, "bold": True, "italic": True}}}
 
 
 def outputs(variants):
@@ -157,12 +165,16 @@ def outputs(variants):
         name = "Cappulune " + variant["name"]
         theme_path = f"themes/{slug}-color-theme.json"
         themes.append({"label": name, "uiTheme": "vs-dark" if dark else "vs", "path": "./" + theme_path})
-        result["ports/vscode/" + theme_path] = dump(vscode(name, c, dark))
+        syntax = variant["syntax"]
+        comment = variant["commentForeground"]
+        result["ports/vscode/" + theme_path] = dump(vscode(name, c, dark, syntax, comment))
         schemes.append({"name": name, "foreground": c["text"], "background": c["base"],
                         "cursorColor": c["rosewater"], "selectionBackground": c["surface1"], **ansi(c, dark)})
         css.append(f':root[data-cappulune="{slug}"], .cappulune-{slug} {{')
         css.append("  color-scheme: " + variant["mode"] + ";")
         css.extend(f"  --cappulune-{key}: {value};" for key, value in c.items())
+        css.extend(f"  --cappulune-code-{role}: var(--cappulune-{color});" for role, color in syntax.items())
+        css.append(f"  --cappulune-code-comment: {comment};")
         css.append("}")
         css.append("")
     # A static overview for the GitHub README, using the same canonical colors.

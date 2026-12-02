@@ -2,7 +2,7 @@
 
 The canonical [JSON](cappulune.json) contains five flavors and six variants: Foam, Dirty Light, Dirty Dark, Lungo, Espresso and Ristretto. Each has 26 named colors.
 
-Lungo, Espresso and Ristretto follow a light, medium and dark roast progression. Lungo uses amber brown and malt gold, Espresso leans into cocoa and caramel, and Ristretto uses a near-black warm brown with softer accents.
+Lungo, Espresso and Ristretto follow a light, medium and dark roast progression. Lungo pairs amber brown with malt gold, Espresso pairs cocoa with copper, and Ristretto uses charcoal with wine, plum and steel blue.
 
 The hex values are the source for all ports. RGB, HSL and contrast values describe those colors.
 

@@ -46,14 +46,17 @@ const KEYWORDS = new Set([
 ]);
 
 const TOKEN_PATTERN =
-  /("(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|`(?:\\.|[^`\\])*`|#[^\n]*|\/\/[^\n]*|\b\d+(?:\.\d+)?\b|[A-Za-z_$][\w$]*|[+\-*/%=<>!&|^~?:]+)/g;
+  /("(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|`(?:\\.|[^`\\])*`|<!--.*?-->|\/\*.*?\*\/|#[^\n]*|\/\/[^\n]*|\b\d+(?:\.\d+)?\b|[A-Za-z_$][\w$]*|[+\-*/%=<>!&|^~?:]+)/g;
 
-export function HighlightedLine({ line }) {
+const CSS_TOKENS = /\/\*.*?\*\/|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|--[\w-]+|[.#:][\w-]+|\d+(?:\.\d+)?|[a-zA-Z][\w-]*/g;
+
+export function HighlightedLine({ line, language }) {
   const parts = [];
   let lastIndex = 0;
   let match;
 
-  while ((match = TOKEN_PATTERN.exec(line))) {
+  const pattern = language === "CSS" ? CSS_TOKENS : TOKEN_PATTERN;
+  while ((match = pattern.exec(line))) {
     if (match.index > lastIndex) {
       parts.push(line.slice(lastIndex, match.index));
     }
@@ -61,17 +64,37 @@ export function HighlightedLine({ line }) {
     const token = match[0];
     let kind = "";
 
-    if (token.startsWith("#") || token.startsWith("//")) {
+    const after = line.slice(match.index + token.length);
+    if (token.startsWith("//") || token.startsWith("/*") || token.startsWith("<!--") ||
+        (language !== "CSS" && token.startsWith("#"))) {
       kind = "comment";
+    } else if (language === "HTML" && /^[A-Za-z]/.test(token) && /<\/?$/.test(line.slice(0, match.index))) {
+      kind = "tag";
+    } else if (language === "HTML" && /^[<>/]+$/.test(token)) {
+      kind = "tag-punctuation";
+    } else if (language === "HTML" && /^\s*=/.test(after)) {
+      kind = "property";
+    } else if (language === "CSS" && token.startsWith("--")) {
+      kind = "custom-property";
+    } else if (language === "CSS" && /^[.#]/.test(token) && after.includes("{")) {
+      kind = "type";
+    } else if (language === "CSS" && token.startsWith(":") && after.includes("{")) {
+      kind = "keyword";
+    } else if (language === "CSS" && /^\s*:/.test(after)) {
+      kind = "property";
     } else if (/^["'`]/.test(token)) {
       kind = "string";
     } else if (/^\d/.test(token)) {
       kind = "number";
-    } else if (KEYWORDS.has(token)) {
+    } else if (language === "CSS" && /^\s*\(/.test(after)) {
+      kind = "function";
+    } else if (language !== "HTML" && KEYWORDS.has(token)) {
       kind = "keyword";
-    } else if (/^[A-Z]/.test(token)) {
+    } else if (language === "TypeScript" && /^[A-Z][A-Z_\d]+$/.test(token)) {
+      kind = "constant";
+    } else if (language !== "HTML" && /^[A-Z]/.test(token)) {
       kind = "type";
-    } else if (/^\s*\(/.test(line.slice(match.index + token.length))) {
+    } else if (/^\s*\(/.test(after)) {
       kind = "function";
     } else if (/^[+\-*/%=<>!&|^~?:]+$/.test(token)) {
       kind = "operator";
@@ -96,7 +119,7 @@ export function HighlightedLine({ line }) {
   return parts;
 }
 
-export function CodeBlock({ source, showLineNumbers = false, highlightedLine = 0 }) {
+export function CodeBlock({ source, language, showLineNumbers = false, highlightedLine = 0 }) {
   const lines = source.replace(/\r\n/g, "\n").replace(/\n$/, "").split("\n");
 
   return (
@@ -108,7 +131,7 @@ export function CodeBlock({ source, showLineNumbers = false, highlightedLine = 0
         >
           {showLineNumbers && <span className="code-line-number">{index + 1}</span>}
           <code>
-            <HighlightedLine line={line} />
+            <HighlightedLine line={line} language={language} />
           </code>
         </div>
       ))}

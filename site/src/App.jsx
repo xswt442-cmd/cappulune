@@ -281,7 +281,7 @@ export default function App() {
           </div>
 
           <Tabs.Root
-            className="preview-shell"
+            className={`preview-shell cappulune-${previewVariant.slug}`}
             style={previewStyle}
             value={view}
             onValueChange={changeView}

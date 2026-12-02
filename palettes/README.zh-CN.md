@@ -2,7 +2,7 @@
 
 权威数据 [JSON](cappulune.json) 包含五种风味、六套变体：Foam、Dirty Light、Dirty Dark、Lungo、Espresso 和 Ristretto。每套配色有 26 个具名颜色。
 
-Lungo、Espresso 和 Ristretto 分别对应浅烘、中烘和深烘。Lungo 偏琥珀棕和麦芽金，Espresso 偏可可棕和焦糖色，Ristretto 以接近黑色的暖棕为底，强调色更克制。
+Lungo、Espresso 和 Ristretto 分别对应浅烘、中烘和深烘。Lungo 用琥珀棕配麦芽金，Espresso 用可可棕配铜色，Ristretto 的炭灰黑底衬着酒红、李紫和钢蓝。
 
 各端口以十六进制色值为准，RGB、HSL 和对比度用于描述这些颜色。
 

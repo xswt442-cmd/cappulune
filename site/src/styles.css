@@ -1348,12 +1348,17 @@ html[lang="zh-CN"] .hero-copy h1 {
   box-shadow: inset 2px 0 0 var(--cp-surface2);
 }
 
-.token-comment { color: var(--cp-subtext0); }
-.token-string { color: var(--cp-green); }
+.token-comment { color: var(--cappulune-code-comment); font-weight: 700; font-style: italic; }
+.token-string { color: var(--cappulune-code-string); }
 .token-number { color: var(--cp-peach); }
-.token-keyword { color: var(--cp-mauve); }
-.token-type { color: var(--cp-yellow); }
-.token-function { color: var(--cp-blue); }
+.token-keyword { color: var(--cappulune-code-keyword); }
+.token-type { color: var(--cappulune-code-type); }
+.token-tag { color: var(--cappulune-code-tag); }
+.token-tag-punctuation { color: var(--cp-flamingo); }
+.token-property { color: var(--cappulune-code-property); }
+.token-custom-property { color: var(--cp-teal); }
+.token-constant { color: var(--cp-pink); }
+.token-function { color: var(--cappulune-code-function); }
 .token-operator { color: var(--cp-sky); }
 
 .ide-diagnostics {

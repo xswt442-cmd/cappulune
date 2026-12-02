@@ -58,6 +58,7 @@ export default function IdeView({ text, variant }) {
         <div className="ide-code">
           <CodeBlock
             source={sample.source}
+            language={sample.language}
             showLineNumbers
             highlightedLine={8}
           />
