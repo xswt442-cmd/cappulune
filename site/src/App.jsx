@@ -10,6 +10,7 @@ import {
   ChevronDown,
   ExternalLink,
   Palette,
+  Tag,
 } from "lucide-react";
 import {
   defaultVariant,
@@ -25,17 +26,20 @@ import IdeView from "./views/IdeView.jsx";
 
 const LANGS = ["en", "zh-CN"];
 const VIEWS = ["regular", "agent", "ide"];
+const releaseTag = "v0.0.1";
 
 const linkTargets = {
   github: repoUrl,
   palette: `${repoUrl}/blob/main/palettes/cappulune.json`,
   readme: `${repoUrl}#readme`,
+  release: `${repoUrl}/releases/tag/${releaseTag}`,
 };
 
 const linkIcons = {
   github: GithubMark,
   palette: Palette,
   readme: BookOpen,
+  release: Tag,
 };
 
 function GithubMark({ size = 16 }) {
@@ -339,7 +343,11 @@ export default function App() {
                   <span className="link-icon"><Icon size={18} /></span>
                   <span>
                     <strong>{item.label}</strong>
-                    <small>{item.description}</small>
+                    {item.key === "release" ? (
+                      <small className="release-tag">{releaseTag}</small>
+                    ) : (
+                      <small>{item.description}</small>
+                    )}
                   </span>
                   <ExternalLink className="link-arrow" size={15} />
                 </a>

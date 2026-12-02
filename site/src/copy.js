@@ -134,6 +134,7 @@ export const copy = {
         { key: "github", label: "GitHub", description: "Source, issues and releases" },
         { key: "palette", label: "Palette JSON", description: "All 26 colors for every variant" },
         { key: "readme", label: "README", description: "Usage, ports and project notes" },
+        { key: "release", label: "Release" },
       ],
     },
     footer: {
@@ -277,6 +278,7 @@ export const copy = {
         { key: "github", label: "GitHub", description: "源码、问题与发布" },
         { key: "palette", label: "色板 JSON", description: "六套变体的全部 26 个颜色" },
         { key: "readme", label: "README", description: "使用方式、端口与项目说明" },
+        { key: "release", label: "版本发布" },
       ],
     },
     footer: {

@@ -16,6 +16,7 @@
 <p align="center">
   <a href="#flavors"><img src="https://img.shields.io/badge/FLAVORS-6%20variants-A8C29F?style=for-the-badge&amp;labelColor=251E1A" alt="6 flavors" height="26"></a>
   <a href="palettes/cappulune.json"><img src="https://img.shields.io/badge/PALETTE-26%20colors-B4B0CE?style=for-the-badge&amp;labelColor=251E1A" alt="26 colors" height="26"></a>
+  <a href="https://github.com/xswt442-cmd/cappulune/releases/latest"><img src="https://img.shields.io/github/v/release/xswt442-cmd/cappulune?label=RELEASE&amp;style=for-the-badge&amp;labelColor=251E1A&amp;color=E4CC93" alt="最新发布" height="26"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-DDAC86?style=for-the-badge&amp;labelColor=251E1A" alt="MIT License" height="26"></a>
 </p>
 

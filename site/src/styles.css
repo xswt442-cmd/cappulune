@@ -1410,7 +1410,7 @@ html[lang="zh-CN"] .hero-copy h1 {
 
 .link-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 12px;
 }
 
@@ -1455,6 +1455,16 @@ html[lang="zh-CN"] .hero-copy h1 {
   color: var(--cp-subtext0);
   font-size: 0.65rem;
   line-height: 1.45;
+}
+
+.link-card .release-tag {
+  display: inline-block;
+  padding: 2px 7px;
+  border: 1px solid var(--cp-surface2);
+  border-radius: 999px;
+  background: var(--cp-surface0);
+  color: var(--cp-text);
+  font-weight: 650;
 }
 
 .link-arrow {
