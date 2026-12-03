@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.0.2
+
+- Grouped syntax colors into three families: Foam and Dirty Light, Dirty Dark, and the three roasts.
+- Improved code readability with more distinct type and string colors, stronger comment colors, and dedicated CSS highlighting for selectors and custom properties.
+- Softened Dirty Dark's coffee tint and gave Ristretto a near-black background with a hint of warmth.
+- Updated the [live preview](https://cappulune.xswt.fyi/) to show the revised syntax colors.
+
 ## v0.0.1
 
 ### What's Changed

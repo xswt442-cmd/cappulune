@@ -20,10 +20,10 @@ code --extensionDevelopmentPath="$PWD/ports/vscode" samples
 
 ## 安装
 
-从 [GitHub 最新发布](https://github.com/xswt442-cmd/cappulune/releases/latest)下载 `cappulune-0.0.1.vsix`。在命令面板中选择 **Extensions: Install from VSIX…**，然后选中下载的文件，也可以运行：
+从 [GitHub 最新发布](https://github.com/xswt442-cmd/cappulune/releases/latest)下载 `cappulune-0.0.2.vsix`。在命令面板中选择 **Extensions: Install from VSIX…**，然后选中下载的文件，也可以运行：
 
 ```sh
-code --install-extension cappulune-0.0.1.vsix
+code --install-extension cappulune-0.0.2.vsix
 ```
 
 打开 **Preferences: Color Theme**，选择一套 Cappulune 主题。
