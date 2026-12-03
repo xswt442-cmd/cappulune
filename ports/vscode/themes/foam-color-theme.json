@@ -364,7 +364,7 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#5E3E2F",
+        "foreground": "#783817",
         "fontStyle": "bold italic"
       }
     },
@@ -400,7 +400,7 @@
     "keyword": "#206574",
     "operator": "#4C646E",
     "comment": {
-      "foreground": "#5E3E2F",
+      "foreground": "#783817",
       "bold": true,
       "italic": true
     }

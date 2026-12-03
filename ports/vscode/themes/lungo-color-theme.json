@@ -109,7 +109,7 @@
     "terminal.ansiGreen": "#A4B782",
     "terminal.ansiYellow": "#E0BE73",
     "terminal.ansiBlue": "#89A9AE",
-    "terminal.ansiMagenta": "#CD9987",
+    "terminal.ansiMagenta": "#C097BB",
     "terminal.ansiCyan": "#85B19B",
     "terminal.ansiWhite": "#D3BDA6",
     "terminal.ansiBrightBlack": "#9E9085",
@@ -169,7 +169,7 @@
         "storage.type"
       ],
       "settings": {
-        "foreground": "#CD9987"
+        "foreground": "#C097BB"
       }
     },
     {
@@ -261,7 +261,7 @@
         "entity.other.attribute-name.pseudo-element.css"
       ],
       "settings": {
-        "foreground": "#CD9987"
+        "foreground": "#C097BB"
       }
     },
     {
@@ -364,7 +364,7 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#D6C7A8",
+        "foreground": "#78CAF4",
         "fontStyle": "bold italic"
       }
     },
@@ -397,10 +397,10 @@
     "namespace": "#8BA7B1",
     "number": "#DAA063",
     "string": "#A4B782",
-    "keyword": "#CD9987",
+    "keyword": "#C097BB",
     "operator": "#91AAA9",
     "comment": {
-      "foreground": "#D6C7A8",
+      "foreground": "#78CAF4",
       "bold": true,
       "italic": true
     }

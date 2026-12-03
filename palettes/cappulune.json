@@ -28,7 +28,7 @@
         "property": "yellow",
         "string": "green"
       },
-      "commentForeground": "#5E3E2F",
+      "commentForeground": "#783817",
       "colors": {
         "rosewater": {
           "hex": "#A57166",
@@ -465,7 +465,7 @@
         "property": "yellow",
         "string": "green"
       },
-      "commentForeground": "#3F424D",
+      "commentForeground": "#783817",
       "colors": {
         "rosewater": {
           "hex": "#9B6A5F",
@@ -892,17 +892,17 @@
       "mode": "dark",
       "dark": true,
       "tagline": "奶咖浅暗 · 浓缩与厚奶柔和交融",
-      "description": "Dirty 的深色变体：冰博克厚奶与热浓缩融合后的稳底奶咖 (#392F28)，配冰奶白正文 (#EAE3DB) 与冷暖均衡的强调色，沉稳耐看。",
-      "textContrastOnBase": 10.25,
+      "description": "Dirty 的深色变体：冰博克厚奶与热浓缩融合后的稳底奶咖 (#37302D)，配冰奶白正文 (#EAE3DB) 与冷暖均衡的强调色，沉稳耐看。",
+      "textContrastOnBase": 10.17,
       "syntax": {
-        "type": "sapphire",
-        "tag": "sapphire",
-        "keyword": "blue",
-        "function": "mauve",
-        "property": "yellow",
-        "string": "green"
+        "type": "teal",
+        "tag": "teal",
+        "keyword": "sapphire",
+        "function": "yellow",
+        "property": "blue",
+        "string": "pink"
       },
-      "commentForeground": "#D6C4A3",
+      "commentForeground": "#73DDB9",
       "colors": {
         "rosewater": {
           "hex": "#E5CDC2",
@@ -917,7 +917,7 @@
             "l": 83
           },
           "accent": true,
-          "contrastOnBase": 8.59,
+          "contrastOnBase": 8.53,
           "role": "肉桂粉陶 · 光标/点缀"
         },
         "flamingo": {
@@ -933,7 +933,7 @@
             "l": 76
           },
           "accent": true,
-          "contrastOnBase": 6.73,
+          "contrastOnBase": 6.68,
           "role": "暖陶浅红 · 特殊符号"
         },
         "pink": {
@@ -949,8 +949,8 @@
             "l": 77
           },
           "accent": true,
-          "contrastOnBase": 6.72,
-          "role": "干枯玫瑰 · 常量"
+          "contrastOnBase": 6.67,
+          "role": "干枯玫瑰 · 字符串/常量"
         },
         "mauve": {
           "hex": "#D8A0C2",
@@ -965,8 +965,8 @@
             "l": 74
           },
           "accent": true,
-          "contrastOnBase": 6.04,
-          "role": "豆沙玫紫 · 函数"
+          "contrastOnBase": 5.99,
+          "role": "豆沙玫紫 · 终端洋红"
         },
         "red": {
           "hex": "#D7938F",
@@ -981,7 +981,7 @@
             "l": 70
           },
           "accent": true,
-          "contrastOnBase": 5.25,
+          "contrastOnBase": 5.21,
           "role": "烘焙咖啡果 · 错误/删除"
         },
         "maroon": {
@@ -997,7 +997,7 @@
             "l": 74
           },
           "accent": true,
-          "contrastOnBase": 5.98,
+          "contrastOnBase": 5.93,
           "role": "可可豆红 · 参数/告警"
         },
         "peach": {
@@ -1013,7 +1013,7 @@
             "l": 69
           },
           "accent": true,
-          "contrastOnBase": 6.13,
+          "contrastOnBase": 6.08,
           "role": "焦糖肉桂 · 数字/主强调"
         },
         "yellow": {
@@ -1029,8 +1029,8 @@
             "l": 71
           },
           "accent": true,
-          "contrastOnBase": 7.52,
-          "role": "蜂蜜金 · 属性/警告"
+          "contrastOnBase": 7.47,
+          "role": "蜂蜜金 · 函数/警告"
         },
         "green": {
           "hex": "#AEC590",
@@ -1045,8 +1045,8 @@
             "l": 67
           },
           "accent": true,
-          "contrastOnBase": 6.94,
-          "role": "薄荷奶绿 · 字符串/成功"
+          "contrastOnBase": 6.89,
+          "role": "薄荷奶绿 · 成功/新增"
         },
         "teal": {
           "hex": "#7DCBBE",
@@ -1061,8 +1061,8 @@
             "l": 64
           },
           "accent": true,
-          "contrastOnBase": 6.93,
-          "role": "茶青 · 自定义属性/转义"
+          "contrastOnBase": 6.87,
+          "role": "薄荷青 · 类型/标签/转义"
         },
         "sky": {
           "hex": "#94C2CB",
@@ -1077,7 +1077,7 @@
             "l": 69
           },
           "accent": true,
-          "contrastOnBase": 6.73,
+          "contrastOnBase": 6.68,
           "role": "雾霾奶蓝 · 运算符"
         },
         "sapphire": {
@@ -1093,24 +1093,24 @@
             "l": 80
           },
           "accent": true,
-          "contrastOnBase": 6.15,
-          "role": "蓝靛 · 类型/标签/构造器"
+          "contrastOnBase": 6.11,
+          "role": "蓝靛 · 关键字/构造器"
         },
         "blue": {
-          "hex": "#7DCDD1",
+          "hex": "#96B8D9",
           "rgb": {
-            "r": 125,
-            "g": 205,
-            "b": 209
+            "r": 150,
+            "g": 184,
+            "b": 217
           },
           "hsl": {
-            "h": 183,
-            "s": 48,
-            "l": 65
+            "h": 210,
+            "s": 47,
+            "l": 72
           },
           "accent": true,
-          "contrastOnBase": 7.15,
-          "role": "湖蓝 · 关键字/链接"
+          "contrastOnBase": 6.26,
+          "role": "雾蓝 · 属性/链接"
         },
         "lavender": {
           "hex": "#AEAED4",
@@ -1125,7 +1125,7 @@
             "l": 76
           },
           "accent": true,
-          "contrastOnBase": 6.09,
+          "contrastOnBase": 6.04,
           "role": "薰衣草奶 · 焦点"
         },
         "text": {
@@ -1141,7 +1141,7 @@
             "l": 89
           },
           "accent": false,
-          "contrastOnBase": 10.25,
+          "contrastOnBase": 10.17,
           "role": "主正文 / 标题"
         },
         "subtext1": {
@@ -1157,7 +1157,7 @@
             "l": 78
           },
           "accent": false,
-          "contrastOnBase": 7.8,
+          "contrastOnBase": 7.75,
           "role": "次级标题 / 摘要"
         },
         "subtext0": {
@@ -1173,7 +1173,7 @@
             "l": 70
           },
           "accent": false,
-          "contrastOnBase": 6.31,
+          "contrastOnBase": 6.26,
           "role": "标签 / 辅助说明"
         },
         "overlay2": {
@@ -1189,7 +1189,7 @@
             "l": 59
           },
           "accent": false,
-          "contrastOnBase": 4.51,
+          "contrastOnBase": 4.48,
           "role": "弱图标 / 分隔线"
         },
         "overlay1": {
@@ -1205,7 +1205,7 @@
             "l": 51
           },
           "accent": false,
-          "contrastOnBase": 3.43,
+          "contrastOnBase": 3.4,
           "role": "提示 / 缩进参考线"
         },
         "overlay0": {
@@ -1221,83 +1221,83 @@
             "l": 43
           },
           "accent": false,
-          "contrastOnBase": 2.52,
+          "contrastOnBase": 2.5,
           "role": "禁用态 / 暗边框"
         },
         "surface2": {
-          "hex": "#615147",
+          "hex": "#5E524D",
           "rgb": {
-            "r": 97,
-            "g": 81,
-            "b": 71
+            "r": 94,
+            "g": 82,
+            "b": 77
           },
           "hsl": {
-            "h": 23,
-            "s": 15,
-            "l": 33
+            "h": 18,
+            "s": 10,
+            "l": 34
           },
           "accent": false,
           "contrastOnBase": 1.72,
           "role": "悬浮高亮表面"
         },
         "surface1": {
-          "hex": "#53453C",
+          "hex": "#504641",
           "rgb": {
-            "r": 83,
-            "g": 69,
-            "b": 60
+            "r": 80,
+            "g": 70,
+            "b": 65
           },
           "hsl": {
-            "h": 23,
-            "s": 16,
+            "h": 20,
+            "s": 10,
             "l": 28
           },
           "accent": false,
-          "contrastOnBase": 1.42,
+          "contrastOnBase": 1.41,
           "role": "输入边框 / 选中"
         },
         "surface0": {
-          "hex": "#443931",
+          "hex": "#413935",
           "rgb": {
-            "r": 68,
+            "r": 65,
             "g": 57,
-            "b": 49
+            "b": 53
           },
           "hsl": {
-            "h": 25,
-            "s": 16,
+            "h": 20,
+            "s": 10,
             "l": 23
           },
           "accent": false,
-          "contrastOnBase": 1.16,
+          "contrastOnBase": 1.15,
           "role": "卡片 / 按钮底色"
         },
         "base": {
-          "hex": "#392F28",
+          "hex": "#37302D",
           "rgb": {
-            "r": 57,
-            "g": 47,
-            "b": 40
+            "r": 55,
+            "g": 48,
+            "b": 45
           },
           "hsl": {
-            "h": 25,
-            "s": 18,
-            "l": 19
+            "h": 18,
+            "s": 10,
+            "l": 20
           },
           "accent": false,
           "contrastOnBase": 1.0,
           "role": "主工作区背景"
         },
         "mantle": {
-          "hex": "#322923",
+          "hex": "#302A27",
           "rgb": {
-            "r": 50,
-            "g": 41,
-            "b": 35
+            "r": 48,
+            "g": 42,
+            "b": 39
           },
           "hsl": {
-            "h": 24,
-            "s": 18,
+            "h": 20,
+            "s": 10,
             "l": 17
           },
           "accent": false,
@@ -1305,16 +1305,16 @@
           "role": "侧边栏 / 终端底"
         },
         "crust": {
-          "hex": "#2B231E",
+          "hex": "#292422",
           "rgb": {
-            "r": 43,
-            "g": 35,
-            "b": 30
+            "r": 41,
+            "g": 36,
+            "b": 34
           },
           "hsl": {
-            "h": 23,
-            "s": 18,
-            "l": 14
+            "h": 17,
+            "s": 9,
+            "l": 15
           },
           "accent": false,
           "contrastOnBase": 1.18,
@@ -1339,7 +1339,7 @@
         "property": "lavender",
         "string": "green"
       },
-      "commentForeground": "#D6C7A8",
+      "commentForeground": "#78CAF4",
       "colors": {
         "rosewater": {
           "hex": "#DFC5BA",
@@ -1390,20 +1390,20 @@
           "role": "干枯玫瑰 · 常量/标签"
         },
         "mauve": {
-          "hex": "#CD9987",
+          "hex": "#C097BB",
           "rgb": {
-            "r": 205,
-            "g": 153,
-            "b": 135
+            "r": 192,
+            "g": 151,
+            "b": 187
           },
           "hsl": {
-            "h": 15,
-            "s": 41,
+            "h": 307,
+            "s": 25,
             "l": 67
           },
           "accent": true,
-          "contrastOnBase": 5.52,
-          "role": "浅肉桂 · 关键字"
+          "contrastOnBase": 5.44,
+          "role": "豆沙紫 · 关键字"
         },
         "red": {
           "hex": "#D6928C",
@@ -1769,14 +1769,14 @@
       "description": "中烘风味。深可可棕铺底，焦糖色带一点红棕，配奶白正文。",
       "textContrastOnBase": 11.29,
       "syntax": {
-        "type": "flamingo",
+        "type": "yellow",
         "tag": "pink",
         "keyword": "mauve",
-        "function": "yellow",
+        "function": "blue",
         "property": "lavender",
-        "string": "teal"
+        "string": "green"
       },
-      "commentForeground": "#BED6C9",
+      "commentForeground": "#78CAF4",
       "colors": {
         "rosewater": {
           "hex": "#E3CABD",
@@ -1808,7 +1808,7 @@
           },
           "accent": true,
           "contrastOnBase": 7.79,
-          "role": "奶油铜 · 类型/特殊符号"
+          "role": "奶油铜 · 特殊符号"
         },
         "pink": {
           "hex": "#D7A099",
@@ -1904,7 +1904,7 @@
           },
           "accent": true,
           "contrastOnBase": 8.54,
-          "role": "焦糖金 · 函数/警告"
+          "role": "焦糖金 · 类型/警告"
         },
         "green": {
           "hex": "#A7B798",
@@ -1920,7 +1920,7 @@
           },
           "accent": true,
           "contrastOnBase": 7.73,
-          "role": "草本绿 · 成功/新增"
+          "role": "草本绿 · 字符串/成功"
         },
         "teal": {
           "hex": "#94B5A6",
@@ -1936,7 +1936,7 @@
           },
           "accent": true,
           "contrastOnBase": 7.38,
-          "role": "奶油鼠尾草 · 字符串/转义"
+          "role": "奶油鼠尾草 · 转义/正则"
         },
         "sky": {
           "hex": "#9BAEB8",
@@ -1984,7 +1984,7 @@
           },
           "accent": true,
           "contrastOnBase": 7.31,
-          "role": "烟蓝 · 链接"
+          "role": "烟蓝 · 函数/链接"
         },
         "lavender": {
           "hex": "#C3A1B0",
@@ -2204,16 +2204,16 @@
       "dark": true,
       "tagline": "深烘 · 炭灰黑",
       "description": "深烘风味。炭灰黑铺底，配酒红、李紫和钢蓝，正文保留一点暖灰。",
-      "textContrastOnBase": 12.61,
+      "textContrastOnBase": 12.37,
       "syntax": {
-        "type": "flamingo",
+        "type": "yellow",
         "tag": "pink",
         "keyword": "mauve",
         "function": "blue",
         "property": "lavender",
-        "string": "sapphire"
+        "string": "green"
       },
-      "commentForeground": "#C6C3D6",
+      "commentForeground": "#78CAF4",
       "colors": {
         "rosewater": {
           "hex": "#DFC1BD",
@@ -2228,7 +2228,7 @@
             "l": 81
           },
           "accent": true,
-          "contrastOnBase": 11.1,
+          "contrastOnBase": 10.89,
           "role": "肉桂粉陶 · 光标/点缀"
         },
         "flamingo": {
@@ -2244,8 +2244,8 @@
             "l": 73
           },
           "accent": true,
-          "contrastOnBase": 8.02,
-          "role": "酒渍玫瑰 · 类型/特殊符号"
+          "contrastOnBase": 7.86,
+          "role": "酒渍玫瑰 · 特殊符号"
         },
         "pink": {
           "hex": "#CE94AD",
@@ -2260,7 +2260,7 @@
             "l": 69
           },
           "accent": true,
-          "contrastOnBase": 7.52,
+          "contrastOnBase": 7.37,
           "role": "浆果玫红 · 常量/标签"
         },
         "mauve": {
@@ -2276,7 +2276,7 @@
             "l": 70
           },
           "accent": true,
-          "contrastOnBase": 7.58,
+          "contrastOnBase": 7.44,
           "role": "烟熏李紫 · 关键字"
         },
         "red": {
@@ -2292,7 +2292,7 @@
             "l": 65
           },
           "accent": true,
-          "contrastOnBase": 6.29,
+          "contrastOnBase": 6.17,
           "role": "酒红 · 错误/删除"
         },
         "maroon": {
@@ -2308,7 +2308,7 @@
             "l": 65
           },
           "accent": true,
-          "contrastOnBase": 6.69,
+          "contrastOnBase": 6.56,
           "role": "灰酒红 · 参数/告警"
         },
         "peach": {
@@ -2324,7 +2324,7 @@
             "l": 65
           },
           "accent": true,
-          "contrastOnBase": 7.46,
+          "contrastOnBase": 7.32,
           "role": "焦糖肉桂 · 数字/主强调"
         },
         "yellow": {
@@ -2340,8 +2340,8 @@
             "l": 64
           },
           "accent": true,
-          "contrastOnBase": 8.75,
-          "role": "蜂蜜油脂 · 警告"
+          "contrastOnBase": 8.58,
+          "role": "蜂蜜油脂 · 类型/警告"
         },
         "green": {
           "hex": "#99B197",
@@ -2356,8 +2356,8 @@
             "l": 64
           },
           "accent": true,
-          "contrastOnBase": 8.08,
-          "role": "草本绿 · 成功/新增"
+          "contrastOnBase": 7.92,
+          "role": "草本绿 · 字符串/成功"
         },
         "teal": {
           "hex": "#89A6A2",
@@ -2372,7 +2372,7 @@
             "l": 59
           },
           "accent": true,
-          "contrastOnBase": 7.14,
+          "contrastOnBase": 7.01,
           "role": "鼠尾草青 · 转义/正则"
         },
         "sky": {
@@ -2388,7 +2388,7 @@
             "l": 65
           },
           "accent": true,
-          "contrastOnBase": 7.66,
+          "contrastOnBase": 7.52,
           "role": "雾霾奶蓝 · 运算符"
         },
         "sapphire": {
@@ -2404,8 +2404,8 @@
             "l": 68
           },
           "accent": true,
-          "contrastOnBase": 7.8,
-          "role": "钢蓝 · 字符串/构造器"
+          "contrastOnBase": 7.65,
+          "role": "钢蓝 · 构造器"
         },
         "blue": {
           "hex": "#90A4C2",
@@ -2420,7 +2420,7 @@
             "l": 66
           },
           "accent": true,
-          "contrastOnBase": 7.35,
+          "contrastOnBase": 7.21,
           "role": "钢蓝 · 函数/链接"
         },
         "lavender": {
@@ -2436,7 +2436,7 @@
             "l": 68
           },
           "accent": true,
-          "contrastOnBase": 7.4,
+          "contrastOnBase": 7.26,
           "role": "灰李紫 · 属性/焦点"
         },
         "text": {
@@ -2452,7 +2452,7 @@
             "l": 83
           },
           "accent": false,
-          "contrastOnBase": 12.61,
+          "contrastOnBase": 12.37,
           "role": "主正文 / 标题"
         },
         "subtext1": {
@@ -2468,7 +2468,7 @@
             "l": 74
           },
           "accent": false,
-          "contrastOnBase": 9.78,
+          "contrastOnBase": 9.59,
           "role": "次级标题 / 摘要"
         },
         "subtext0": {
@@ -2484,7 +2484,7 @@
             "l": 66
           },
           "accent": false,
-          "contrastOnBase": 7.72,
+          "contrastOnBase": 7.58,
           "role": "标签 / 辅助说明"
         },
         "overlay2": {
@@ -2500,7 +2500,7 @@
             "l": 55
           },
           "accent": false,
-          "contrastOnBase": 5.48,
+          "contrastOnBase": 5.38,
           "role": "弱图标 / 分隔线"
         },
         "overlay1": {
@@ -2516,7 +2516,7 @@
             "l": 46
           },
           "accent": false,
-          "contrastOnBase": 3.93,
+          "contrastOnBase": 3.86,
           "role": "提示 / 缩进参考线"
         },
         "overlay0": {
@@ -2532,7 +2532,7 @@
             "l": 37
           },
           "accent": false,
-          "contrastOnBase": 2.78,
+          "contrastOnBase": 2.72,
           "role": "禁用态 / 暗边框"
         },
         "surface2": {
@@ -2548,7 +2548,7 @@
             "l": 20
           },
           "accent": false,
-          "contrastOnBase": 1.43,
+          "contrastOnBase": 1.41,
           "role": "悬浮高亮表面"
         },
         "surface1": {
@@ -2564,7 +2564,7 @@
             "l": 15
           },
           "accent": false,
-          "contrastOnBase": 1.24,
+          "contrastOnBase": 1.22,
           "role": "输入边框 / 选中"
         },
         "surface0": {
@@ -2580,20 +2580,20 @@
             "l": 12
           },
           "accent": false,
-          "contrastOnBase": 1.12,
+          "contrastOnBase": 1.09,
           "role": "卡片 / 按钮底色"
         },
         "base": {
-          "hex": "#141213",
+          "hex": "#181412",
           "rgb": {
-            "r": 20,
-            "g": 18,
-            "b": 19
+            "r": 24,
+            "g": 20,
+            "b": 18
           },
           "hsl": {
-            "h": 330,
-            "s": 5,
-            "l": 7
+            "h": 20,
+            "s": 14,
+            "l": 8
           },
           "accent": false,
           "contrastOnBase": 1.0,
@@ -2612,7 +2612,7 @@
             "l": 6
           },
           "accent": false,
-          "contrastOnBase": 1.03,
+          "contrastOnBase": 1.05,
           "role": "侧边栏 / 终端底"
         },
         "crust": {
@@ -2628,7 +2628,7 @@
             "l": 5
           },
           "accent": false,
-          "contrastOnBase": 1.05,
+          "contrastOnBase": 1.07,
           "role": "标题栏 / 外框底"
         }
       }

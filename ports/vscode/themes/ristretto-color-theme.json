@@ -9,7 +9,7 @@
     "focusBorder": "#90A4C2",
     "textLink.foreground": "#90A4C2",
     "textLink.activeForeground": "#8EAACD",
-    "editor.background": "#141213",
+    "editor.background": "#181412",
     "editor.foreground": "#DAD3CF",
     "editorCursor.foreground": "#DFC1BD",
     "editorLineNumber.foreground": "#92898B",
@@ -29,7 +29,7 @@
     "editorInfo.foreground": "#90A4C2",
     "editorGroupHeader.tabsBackground": "#100F10",
     "editorGroup.border": "#201D1E",
-    "tab.activeBackground": "#141213",
+    "tab.activeBackground": "#181412",
     "tab.activeForeground": "#DAD3CF",
     "tab.inactiveBackground": "#100F10",
     "tab.inactiveForeground": "#ABA5AA",
@@ -128,7 +128,7 @@
         "string"
       ],
       "settings": {
-        "foreground": "#8EAACD"
+        "foreground": "#99B197"
       }
     },
     {
@@ -201,7 +201,7 @@
         "support.class"
       ],
       "settings": {
-        "foreground": "#DB98A2"
+        "foreground": "#C6AF81"
       }
     },
     {
@@ -251,7 +251,7 @@
         "entity.other.attribute-name.id.css"
       ],
       "settings": {
-        "foreground": "#DB98A2"
+        "foreground": "#C6AF81"
       }
     },
     {
@@ -364,7 +364,7 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#C6C3D6",
+        "foreground": "#78CAF4",
         "fontStyle": "bold italic"
       }
     },
@@ -382,12 +382,12 @@
     }
   ],
   "semanticTokenColors": {
-    "class": "#DB98A2",
-    "interface": "#DB98A2",
-    "type": "#DB98A2",
-    "enum": "#DB98A2",
-    "struct": "#DB98A2",
-    "typeParameter": "#DB98A2",
+    "class": "#C6AF81",
+    "interface": "#C6AF81",
+    "type": "#C6AF81",
+    "enum": "#C6AF81",
+    "struct": "#C6AF81",
+    "typeParameter": "#C6AF81",
     "function": "#90A4C2",
     "method": "#90A4C2",
     "parameter": "#C28C9C",
@@ -396,11 +396,11 @@
     "enumMember": "#CE94AD",
     "namespace": "#8EAACD",
     "number": "#C79A87",
-    "string": "#8EAACD",
+    "string": "#99B197",
     "keyword": "#C296CD",
     "operator": "#94A9B8",
     "comment": {
-      "foreground": "#C6C3D6",
+      "foreground": "#78CAF4",
       "bold": true,
       "italic": true
     }

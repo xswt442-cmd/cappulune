@@ -33,9 +33,9 @@
 <rect x="730" y="80" width="43" height="38" rx="6" fill="#394486"/>
 <rect x="780" y="80" width="43" height="38" rx="6" fill="#195B6A"/>
 <rect x="830" y="80" width="43" height="38" rx="6" fill="#595078"/>
-<rect x="0" y="136" width="900" height="62" rx="12" fill="#392F28" stroke="#615147"/>
+<rect x="0" y="136" width="900" height="62" rx="12" fill="#37302D" stroke="#5E524D"/>
 <text x="18" y="163" fill="#EAE3DB" font-family="sans-serif" font-size="17" font-weight="bold">Dirty Dark</text>
-<text x="18" y="182" fill="#B7B4AF" font-family="monospace" font-size="12">#392F28</text>
+<text x="18" y="182" fill="#B7B4AF" font-family="monospace" font-size="12">#37302D</text>
 <rect x="180" y="148" width="43" height="38" rx="6" fill="#E5CDC2"/>
 <rect x="230" y="148" width="43" height="38" rx="6" fill="#DDB0A8"/>
 <rect x="280" y="148" width="43" height="38" rx="6" fill="#DCAEBC"/>
@@ -48,7 +48,7 @@
 <rect x="630" y="148" width="43" height="38" rx="6" fill="#7DCBBE"/>
 <rect x="680" y="148" width="43" height="38" rx="6" fill="#94C2CB"/>
 <rect x="730" y="148" width="43" height="38" rx="6" fill="#A8ADF1"/>
-<rect x="780" y="148" width="43" height="38" rx="6" fill="#7DCDD1"/>
+<rect x="780" y="148" width="43" height="38" rx="6" fill="#96B8D9"/>
 <rect x="830" y="148" width="43" height="38" rx="6" fill="#AEAED4"/>
 <rect x="0" y="204" width="900" height="62" rx="12" fill="#392B21" stroke="#604939"/>
 <text x="18" y="231" fill="#E9D5BE" font-family="sans-serif" font-size="17" font-weight="bold">Lungo</text>
@@ -56,7 +56,7 @@
 <rect x="180" y="216" width="43" height="38" rx="6" fill="#DFC5BA"/>
 <rect x="230" y="216" width="43" height="38" rx="6" fill="#D7A799"/>
 <rect x="280" y="216" width="43" height="38" rx="6" fill="#D5A1B0"/>
-<rect x="330" y="216" width="43" height="38" rx="6" fill="#CD9987"/>
+<rect x="330" y="216" width="43" height="38" rx="6" fill="#C097BB"/>
 <rect x="380" y="216" width="43" height="38" rx="6" fill="#D6928C"/>
 <rect x="430" y="216" width="43" height="38" rx="6" fill="#C59982"/>
 <rect x="480" y="216" width="43" height="38" rx="6" fill="#DAA063"/>
@@ -84,9 +84,9 @@
 <rect x="730" y="284" width="43" height="38" rx="6" fill="#8FAAC1"/>
 <rect x="780" y="284" width="43" height="38" rx="6" fill="#95B0C9"/>
 <rect x="830" y="284" width="43" height="38" rx="6" fill="#C3A1B0"/>
-<rect x="0" y="340" width="900" height="62" rx="12" fill="#141213" stroke="#343031"/>
+<rect x="0" y="340" width="900" height="62" rx="12" fill="#181412" stroke="#343031"/>
 <text x="18" y="367" fill="#DAD3CF" font-family="sans-serif" font-size="17" font-weight="bold">Ristretto</text>
-<text x="18" y="386" fill="#ABA5AA" font-family="monospace" font-size="12">#141213</text>
+<text x="18" y="386" fill="#ABA5AA" font-family="monospace" font-size="12">#181412</text>
 <rect x="180" y="352" width="43" height="38" rx="6" fill="#DFC1BD"/>
 <rect x="230" y="352" width="43" height="38" rx="6" fill="#DB98A2"/>
 <rect x="280" y="352" width="43" height="38" rx="6" fill="#CE94AD"/>

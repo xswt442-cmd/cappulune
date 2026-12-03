@@ -33,7 +33,7 @@
   --cappulune-code-function: var(--cappulune-mauve);
   --cappulune-code-property: var(--cappulune-yellow);
   --cappulune-code-string: var(--cappulune-green);
-  --cappulune-code-comment: #5E3E2F;
+  --cappulune-code-comment: #783817;
 }
 
 :root[data-cappulune="dirty-light"], .cappulune-dirty-light {
@@ -70,7 +70,7 @@
   --cappulune-code-function: var(--cappulune-mauve);
   --cappulune-code-property: var(--cappulune-yellow);
   --cappulune-code-string: var(--cappulune-green);
-  --cappulune-code-comment: #3F424D;
+  --cappulune-code-comment: #783817;
 }
 
 :root[data-cappulune="dirty-dark"], .cappulune-dirty-dark {
@@ -87,7 +87,7 @@
   --cappulune-teal: #7DCBBE;
   --cappulune-sky: #94C2CB;
   --cappulune-sapphire: #A8ADF1;
-  --cappulune-blue: #7DCDD1;
+  --cappulune-blue: #96B8D9;
   --cappulune-lavender: #AEAED4;
   --cappulune-text: #EAE3DB;
   --cappulune-subtext1: #CFC7BF;
@@ -95,19 +95,19 @@
   --cappulune-overlay2: #A1968E;
   --cappulune-overlay1: #8C8178;
   --cappulune-overlay0: #766B63;
-  --cappulune-surface2: #615147;
-  --cappulune-surface1: #53453C;
-  --cappulune-surface0: #443931;
-  --cappulune-base: #392F28;
-  --cappulune-mantle: #322923;
-  --cappulune-crust: #2B231E;
-  --cappulune-code-type: var(--cappulune-sapphire);
-  --cappulune-code-tag: var(--cappulune-sapphire);
-  --cappulune-code-keyword: var(--cappulune-blue);
-  --cappulune-code-function: var(--cappulune-mauve);
-  --cappulune-code-property: var(--cappulune-yellow);
-  --cappulune-code-string: var(--cappulune-green);
-  --cappulune-code-comment: #D6C4A3;
+  --cappulune-surface2: #5E524D;
+  --cappulune-surface1: #504641;
+  --cappulune-surface0: #413935;
+  --cappulune-base: #37302D;
+  --cappulune-mantle: #302A27;
+  --cappulune-crust: #292422;
+  --cappulune-code-type: var(--cappulune-teal);
+  --cappulune-code-tag: var(--cappulune-teal);
+  --cappulune-code-keyword: var(--cappulune-sapphire);
+  --cappulune-code-function: var(--cappulune-yellow);
+  --cappulune-code-property: var(--cappulune-blue);
+  --cappulune-code-string: var(--cappulune-pink);
+  --cappulune-code-comment: #73DDB9;
 }
 
 :root[data-cappulune="lungo"], .cappulune-lungo {
@@ -115,7 +115,7 @@
   --cappulune-rosewater: #DFC5BA;
   --cappulune-flamingo: #D7A799;
   --cappulune-pink: #D5A1B0;
-  --cappulune-mauve: #CD9987;
+  --cappulune-mauve: #C097BB;
   --cappulune-red: #D6928C;
   --cappulune-maroon: #C59982;
   --cappulune-peach: #DAA063;
@@ -144,7 +144,7 @@
   --cappulune-code-function: var(--cappulune-blue);
   --cappulune-code-property: var(--cappulune-lavender);
   --cappulune-code-string: var(--cappulune-green);
-  --cappulune-code-comment: #D6C7A8;
+  --cappulune-code-comment: #78CAF4;
 }
 
 :root[data-cappulune="espresso"], .cappulune-espresso {
@@ -175,13 +175,13 @@
   --cappulune-base: #271D19;
   --cappulune-mantle: #201814;
   --cappulune-crust: #191410;
-  --cappulune-code-type: var(--cappulune-flamingo);
+  --cappulune-code-type: var(--cappulune-yellow);
   --cappulune-code-tag: var(--cappulune-pink);
   --cappulune-code-keyword: var(--cappulune-mauve);
-  --cappulune-code-function: var(--cappulune-yellow);
+  --cappulune-code-function: var(--cappulune-blue);
   --cappulune-code-property: var(--cappulune-lavender);
-  --cappulune-code-string: var(--cappulune-teal);
-  --cappulune-code-comment: #BED6C9;
+  --cappulune-code-string: var(--cappulune-green);
+  --cappulune-code-comment: #78CAF4;
 }
 
 :root[data-cappulune="ristretto"], .cappulune-ristretto {
@@ -209,14 +209,14 @@
   --cappulune-surface2: #343031;
   --cappulune-surface1: #292627;
   --cappulune-surface0: #201D1E;
-  --cappulune-base: #141213;
+  --cappulune-base: #181412;
   --cappulune-mantle: #100F10;
   --cappulune-crust: #0D0C0D;
-  --cappulune-code-type: var(--cappulune-flamingo);
+  --cappulune-code-type: var(--cappulune-yellow);
   --cappulune-code-tag: var(--cappulune-pink);
   --cappulune-code-keyword: var(--cappulune-mauve);
   --cappulune-code-function: var(--cappulune-blue);
   --cappulune-code-property: var(--cappulune-lavender);
-  --cappulune-code-string: var(--cappulune-sapphire);
-  --cappulune-code-comment: #C6C3D6;
+  --cappulune-code-string: var(--cappulune-green);
+  --cappulune-code-comment: #78CAF4;
 }
