@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import heroLogoUrl from "../../logo/cappulune-512.webp";
 import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
 import * as Tabs from "@radix-ui/react-tabs";
@@ -85,11 +85,48 @@ function readView() {
   return VIEWS.includes(requested) ? requested : "regular";
 }
 
+function useSlidingIndicator(containerRef, activeKey) {
+  const [style, setStyle] = useState({ opacity: 0 });
+
+  useLayoutEffect(() => {
+    const container = containerRef.current;
+    if (!container) return;
+
+    const update = () => {
+      const active = container.querySelector('[data-state="on"], [data-state="active"]');
+      if (!active) {
+        setStyle({ opacity: 0 });
+        return;
+      }
+      setStyle({
+        opacity: 1,
+        width: `${active.offsetWidth}px`,
+        height: `${active.offsetHeight}px`,
+        transform: `translate3d(${active.offsetLeft}px, ${active.offsetTop}px, 0)`,
+      });
+    };
+
+    update();
+    if (typeof ResizeObserver === "undefined") return;
+    const observer = new ResizeObserver(update);
+    observer.observe(container);
+    return () => observer.disconnect();
+  }, [activeKey, containerRef]);
+
+  return style;
+}
+
 export default function App() {
   const [language, setLanguage] = useState(readLanguage);
   const [themeSlug, setThemeSlug] = useState(readTheme);
   const [previewSlug, setPreviewSlug] = useState(() => readPreviewTheme(readTheme()));
   const [view, setView] = useState(readView);
+  const langToggleRef = useRef(null);
+  const sceneTabsRef = useRef(null);
+  const variantTabsRef = useRef(null);
+  const langIndicatorStyle = useSlidingIndicator(langToggleRef, language);
+  const sceneIndicatorStyle = useSlidingIndicator(sceneTabsRef, `${view}-${language}`);
+  const variantIndicatorStyle = useSlidingIndicator(variantTabsRef, `${previewSlug}-${language}`);
   const text = copy[language];
   const themeVariant = variantEntries.find((item) => item.slug === themeSlug) ?? variantEntries[0];
   const previewVariant =
@@ -205,12 +242,14 @@ export default function App() {
               <GithubMark size={17} />
             </a>
             <ToggleGroup.Root
+              ref={langToggleRef}
               className="language-toggle"
               type="single"
               value={language}
               onValueChange={(value) => value && setLanguage(value)}
               aria-label={text.language.label}
             >
+              <span className="sliding-indicator" aria-hidden="true" style={langIndicatorStyle} />
               <ToggleGroup.Item value="en">{text.language.en}</ToggleGroup.Item>
               <ToggleGroup.Item value="zh-CN">{text.language.zh}</ToggleGroup.Item>
             </ToggleGroup.Root>
@@ -230,12 +269,8 @@ export default function App() {
 
         <section className="hero-section">
           <div className="hero-copy">
-            <div className="intro-brand">
-              <img src={logoUrl} alt="" width="56" height="56" />
-              <span>Cappulune</span>
-            </div>
-            <p className="intro-name">Cappuccino &amp; Lune</p>
             <h1>{text.hero.title}</h1>
+            <p className="intro-name">Cappuccino &amp; Lune</p>
             <div className="hero-actions">
               <a className="button-primary" href="#preview">
                 {text.hero.primary}
@@ -254,7 +289,7 @@ export default function App() {
                 <span>{text.hero.current}</span>
                 <strong>{themeVariant.name}</strong>
               </div>
-              <span className="mode-pill">
+              <span className="mode-label">
                 {themeVariant.mode === "light" ? text.hero.light : text.hero.dark}
               </span>
             </div>
@@ -287,7 +322,8 @@ export default function App() {
             onValueChange={changeView}
           >
             <div className="preview-toolbar">
-              <Tabs.List className="scene-tabs" aria-label={text.preview.eyebrow}>
+              <Tabs.List ref={sceneTabsRef} className="scene-tabs" aria-label={text.preview.eyebrow}>
+                <span className="sliding-indicator" aria-hidden="true" style={sceneIndicatorStyle} />
                 <Tabs.Trigger value="regular">{text.preview.scenes.regular}</Tabs.Trigger>
                 <Tabs.Trigger value="agent">{text.preview.scenes.agent}</Tabs.Trigger>
                 <Tabs.Trigger value="ide">{text.preview.scenes.ide}</Tabs.Trigger>
@@ -296,12 +332,14 @@ export default function App() {
               <div className="variant-control">
                 <span>{text.preview.variant}</span>
                 <ToggleGroup.Root
+                  ref={variantTabsRef}
                   className="variant-tabs"
                   type="single"
                   value={previewSlug}
                   onValueChange={(value) => value && setPreviewSlug(value)}
                   aria-label={text.preview.variant}
                 >
+                  <span className="sliding-indicator" aria-hidden="true" style={variantIndicatorStyle} />
                   {variantEntries.map((item) => (
                     <ToggleGroup.Item key={item.slug} value={item.slug} title={item.zh}>
                       {item.name}

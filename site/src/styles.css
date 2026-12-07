@@ -2,6 +2,11 @@
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
+  --cp-ease-fluid: cubic-bezier(0.22, 1, 0.36, 1);
+  --cp-frost-bg: color-mix(in srgb, var(--cp-crust) 74%, transparent);
+  --cp-frost-surface: color-mix(in srgb, var(--cp-base) 78%, var(--cp-mantle) 22%);
+  --cp-frost-highlight: inset 0 1px 0 color-mix(in srgb, var(--cp-text) 9%, transparent);
+  --cp-frost-border: color-mix(in srgb, var(--cp-surface2) 68%, transparent);
 }
 
 * {
@@ -22,6 +27,7 @@ body {
   margin: 0;
   background: var(--cp-mantle);
   color: var(--cp-text);
+  transition: background-color 240ms var(--cp-ease-fluid), color 200ms var(--cp-ease-fluid);
 }
 
 a {
@@ -55,9 +61,11 @@ textarea:focus-visible {
   position: sticky;
   top: 0;
   z-index: 20;
-  border-bottom: 1px solid var(--cp-surface1);
-  background: color-mix(in srgb, var(--cp-crust) 88%, transparent);
-  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--cp-frost-border);
+  background: var(--cp-frost-bg);
+  box-shadow: var(--cp-frost-highlight);
+  backdrop-filter: blur(20px) saturate(1.12);
+  transition: background-color 240ms var(--cp-ease-fluid), border-color 220ms var(--cp-ease-fluid);
 }
 
 .header-inner {
@@ -131,12 +139,38 @@ textarea:focus-visible {
 
 .language-toggle,
 .variant-tabs {
+  position: relative;
   display: flex;
   gap: 2px;
   padding: 3px;
-  background: var(--cp-surface0);
-  border: 1px solid var(--cp-surface2);
+  background: color-mix(in srgb, var(--cp-surface0) 76%, transparent);
+  border: 1px solid var(--cp-frost-border);
   border-radius: 999px;
+  box-shadow: inset 0 1px 2px color-mix(in srgb, var(--cp-crust) 24%, transparent);
+}
+
+.sliding-indicator {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: color-mix(in srgb, var(--cp-surface2) 86%, var(--cp-base) 14%);
+  border-radius: 999px;
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--cp-text) 10%, transparent),
+    inset 0 -2px 0 var(--cp-peach),
+    0 2px 8px color-mix(in srgb, var(--cp-crust) 22%, transparent);
+  transition:
+    transform 220ms var(--cp-ease-fluid),
+    width 220ms var(--cp-ease-fluid),
+    height 220ms var(--cp-ease-fluid),
+    opacity 160ms var(--cp-ease-fluid);
+}
+
+.scene-tabs .sliding-indicator {
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--cp-surface1) 88%, var(--cp-base) 12%);
 }
 
 .theme-menu-trigger {
@@ -169,11 +203,14 @@ textarea:focus-visible {
   z-index: 50;
   min-width: 190px;
   padding: 6px;
-  background: var(--cp-base);
-  border: 1px solid var(--cp-surface2);
+  background: color-mix(in srgb, var(--cp-base) 84%, transparent);
+  border: 1px solid var(--cp-frost-border);
   border-radius: 12px;
-  box-shadow: 0 18px 50px color-mix(in srgb, var(--cp-crust) 45%, transparent);
-  animation: menu-in 140ms ease-out;
+  box-shadow:
+    var(--cp-frost-highlight),
+    0 18px 50px color-mix(in srgb, var(--cp-crust) 45%, transparent);
+  backdrop-filter: blur(20px) saturate(1.12);
+  animation: menu-in 160ms var(--cp-ease-fluid);
 }
 
 .theme-menu-item {
@@ -219,6 +256,8 @@ textarea:focus-visible {
 .language-toggle button,
 .variant-tabs button,
 .scene-tabs button {
+  position: relative;
+  z-index: 1;
   color: var(--cp-subtext0);
   background: transparent;
   border: 0;
@@ -227,6 +266,7 @@ textarea:focus-visible {
   font-weight: 700;
   line-height: 1;
   white-space: nowrap;
+  transition: color 180ms var(--cp-ease-fluid);
 }
 
 .language-toggle button {
@@ -236,8 +276,6 @@ textarea:focus-visible {
 .language-toggle button[data-state="on"],
 .variant-tabs button[data-state="on"] {
   color: var(--cp-text);
-  background: var(--cp-surface2);
-  box-shadow: inset 0 -2px 0 var(--cp-peach);
 }
 
 .hero-opening {
@@ -291,28 +329,18 @@ textarea:focus-visible {
   filter: drop-shadow(0 24px 44px color-mix(in srgb, var(--cp-crust) 36%, transparent));
 }
 
-.intro-brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-left: -4px;
-  font-size: 1.4rem;
-  font-weight: 750;
-  letter-spacing: -0.025em;
-}
-
 .intro-name {
-  margin: 8px 0 12px;
+  margin: 12px 0 0;
   color: var(--cp-subtext1);
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   font-style: italic;
 }
 
 .hero-copy h1 {
   margin: 0;
-  font-size: clamp(2.6rem, 4.4vw, 4.6rem);
+  font-size: clamp(2.8rem, 4.8vw, 4.9rem);
   letter-spacing: -0.055em;
-  line-height: 1.05;
+  line-height: 1.02;
   text-wrap: balance;
 }
 
@@ -390,12 +418,16 @@ html[lang="zh-CN"] .hero-copy h1 {
 }
 
 .palette-card {
-  margin-top: 28px;
-  padding: 18px;
-  background: var(--cp-base);
-  border: 1px solid var(--cp-surface1);
+  margin-top: 12px;
+  padding: 20px;
+  background: var(--cp-frost-surface);
+  border: 1px solid var(--cp-frost-border);
   border-radius: 22px;
-  box-shadow: 0 24px 80px color-mix(in srgb, var(--cp-crust) 38%, transparent);
+  box-shadow:
+    var(--cp-frost-highlight),
+    0 24px 80px color-mix(in srgb, var(--cp-crust) 34%, transparent);
+  backdrop-filter: blur(18px) saturate(1.1);
+  transition: background-color 240ms var(--cp-ease-fluid), border-color 220ms var(--cp-ease-fluid);
 }
 
 .palette-card-head,
@@ -424,13 +456,11 @@ html[lang="zh-CN"] .hero-copy h1 {
   letter-spacing: 0.08em;
 }
 
-.mode-pill {
-  padding: 6px 9px;
-  color: var(--cp-text) !important;
-  background: var(--cp-surface0);
-  border: 1px solid var(--cp-surface2);
-  border-radius: 999px;
+.mode-label {
+  color: var(--cp-subtext1) !important;
+  font-size: 0.74rem !important;
   font-weight: 700;
+  letter-spacing: 0.04em;
 }
 
 .palette-strip {
@@ -479,6 +509,7 @@ html[lang="zh-CN"] .hero-copy h1 {
 }
 
 .preview-shell {
+  color: var(--cp-text);
   background: var(--cp-base);
   border: 1px solid var(--cp-surface1);
   border-radius: 20px;
@@ -492,15 +523,19 @@ html[lang="zh-CN"] .hero-copy h1 {
   justify-content: space-between;
   gap: 18px;
   padding: 11px 14px;
-  background: var(--cp-mantle);
-  border-bottom: 1px solid var(--cp-surface1);
+  background: color-mix(in srgb, var(--cp-mantle) 84%, transparent);
+  border-bottom: 1px solid var(--cp-frost-border);
+  box-shadow: var(--cp-frost-highlight);
+  backdrop-filter: blur(16px) saturate(1.08);
 }
 
 .scene-tabs {
+  position: relative;
   display: flex;
   gap: 2px;
   padding: 3px;
-  background: var(--cp-crust);
+  background: color-mix(in srgb, var(--cp-crust) 78%, transparent);
+  border: 1px solid var(--cp-frost-border);
   border-radius: 10px;
 }
 
@@ -511,8 +546,6 @@ html[lang="zh-CN"] .hero-copy h1 {
 
 .scene-tabs button[data-state="active"] {
   color: var(--cp-text);
-  background: var(--cp-surface1);
-  box-shadow: inset 0 -2px 0 var(--cp-peach);
 }
 
 .variant-control {
@@ -1542,6 +1575,16 @@ html[lang="zh-CN"] .hero-copy h1 {
   .hero-mark,
   .theme-menu-content {
     animation: none;
+  }
+
+  body,
+  .site-header,
+  .palette-card,
+  .sliding-indicator,
+  .language-toggle button,
+  .variant-tabs button,
+  .scene-tabs button {
+    transition: none;
   }
 }
 
