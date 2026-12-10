@@ -917,7 +917,7 @@ def outputs(variants):
     })
     result["ports/vscode/package.json"] = dump({
         "name": "cappulune", "displayName": "Cappulune", "description": "Warm coffee-inspired color themes.",
-        "version": "0.0.2", "publisher": "xswt", "license": "MIT",
+        "version": "0.0.3", "publisher": "xswt", "license": "MIT",
         "engines": {"vscode": "^1.80.0"}, "categories": ["Themes"],
         "repository": {"type": "git", "url": "https://github.com/xswt442-cmd/cappulune.git"},
         "contributes": {"themes": themes}

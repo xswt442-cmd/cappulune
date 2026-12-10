@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.0.3
+
+- Added Agent desktop ports: Codex Desktop (`codex-theme-v1`), Cherry Studio v2.x (public semantic Custom CSS), and OpenCode Desktop (`desktop-theme.json`).
+- Added Agent CLI / TUI and editor ports: OpenCode TUI, Claude Code, Gemini CLI, Aider, and Zed (`v0.2.0` single-file bundle).
+- Added terminal ports for Warp, Ghostty, WezTerm, Kitty, and Alacritty alongside Windows Terminal.
+- Added dark-background app icon assets under `logo/dark-bg/`.
+- Updated the showcase site with frosted translucent surfaces, damped sliding controls, and fixed preview text inheritance across mixed light/dark themes.
+
 ## v0.0.2
 
 - Grouped syntax colors into three families: Foam and Dirty Light, Dirty Dark, and the three roasts.

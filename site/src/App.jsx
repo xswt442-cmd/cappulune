@@ -26,7 +26,7 @@ import IdeView from "./views/IdeView.jsx";
 
 const LANGS = ["en", "zh-CN"];
 const VIEWS = ["regular", "agent", "ide"];
-const releaseTag = "v0.0.2";
+const releaseTag = "v0.0.3";
 
 const linkTargets = {
   github: repoUrl,
