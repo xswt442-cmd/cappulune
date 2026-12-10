@@ -44,6 +44,7 @@
 | --- | --- |
 | [VS Code](ports/vscode/) | 从[最新发布](https://github.com/xswt442-cmd/cappulune/releases/latest)下载并安装 VSIX |
 | [Windows Terminal](ports/windows-terminal/) | 复制对应风味的 JSON 配色方案导入设置 |
+| [Codex Desktop](ports/codex-desktop/) | 在 Settings → Appearance 中导入对应主题串 |
 | [CSS](ports/css/) | 直接引入对应的 CSS 变量表 |
 
 > 浅色变体的部分强调色对比度低于 4.5:1。当前保留设计原色，请在实际界面中检查搭配。

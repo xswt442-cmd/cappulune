@@ -1,0 +1,36 @@
+{
+  "schema": "codex-theme-v1",
+  "codeThemeId": "codex",
+  "variants": {
+    "foam": {
+      "name": "Cappulune Foam",
+      "mode": "light",
+      "theme": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"theme\":{\"accent\":\"#206574\",\"contrast\":45,\"fonts\":{\"code\":null,\"ui\":null},\"ink\":\"#43362E\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#566734\",\"diffRemoved\":\"#9A4542\",\"skill\":\"#824768\"},\"surface\":\"#F1EAE1\"},\"variant\":\"light\"}"
+    },
+    "dirty-light": {
+      "name": "Cappulune Dirty Light",
+      "mode": "light",
+      "theme": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"theme\":{\"accent\":\"#195B6A\",\"contrast\":45,\"fonts\":{\"code\":null,\"ui\":null},\"ink\":\"#3A2D25\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#456132\",\"diffRemoved\":\"#903F3A\",\"skill\":\"#793E65\"},\"surface\":\"#E6DDD1\"},\"variant\":\"light\"}"
+    },
+    "dirty-dark": {
+      "name": "Cappulune Dirty Dark",
+      "mode": "dark",
+      "theme": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"theme\":{\"accent\":\"#7DCBBE\",\"contrast\":60,\"fonts\":{\"code\":null,\"ui\":null},\"ink\":\"#EAE3DB\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#AEC590\",\"diffRemoved\":\"#D7938F\",\"skill\":\"#D8A0C2\"},\"surface\":\"#37302D\"},\"variant\":\"dark\"}"
+    },
+    "lungo": {
+      "name": "Cappulune Lungo",
+      "mode": "dark",
+      "theme": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"theme\":{\"accent\":\"#89A9AE\",\"contrast\":60,\"fonts\":{\"code\":null,\"ui\":null},\"ink\":\"#E9D5BE\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#A4B782\",\"diffRemoved\":\"#D6928C\",\"skill\":\"#C097BB\"},\"surface\":\"#392B21\"},\"variant\":\"dark\"}"
+    },
+    "espresso": {
+      "name": "Cappulune Espresso",
+      "mode": "dark",
+      "theme": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"theme\":{\"accent\":\"#95B0C9\",\"contrast\":60,\"fonts\":{\"code\":null,\"ui\":null},\"ink\":\"#E0D4C6\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#A7B798\",\"diffRemoved\":\"#DE8A7F\",\"skill\":\"#C495AE\"},\"surface\":\"#271D19\"},\"variant\":\"dark\"}"
+    },
+    "ristretto": {
+      "name": "Cappulune Ristretto",
+      "mode": "dark",
+      "theme": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"theme\":{\"accent\":\"#90A4C2\",\"contrast\":60,\"fonts\":{\"code\":null,\"ui\":null},\"ink\":\"#DAD3CF\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#99B197\",\"diffRemoved\":\"#CC818B\",\"skill\":\"#C296CD\"},\"surface\":\"#181412\"},\"variant\":\"dark\"}"
+    }
+  }
+}

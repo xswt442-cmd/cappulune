@@ -44,6 +44,7 @@ Five flavors, six variants. `Dirty` comes in both light and dark versions.
 | --- | --- |
 | [VS Code](ports/vscode/) | Install the VSIX from the [latest release](https://github.com/xswt442-cmd/cappulune/releases/latest) |
 | [Windows Terminal](ports/windows-terminal/) | Copy the matching JSON scheme into your settings |
+| [Codex Desktop](ports/codex-desktop/) | Import the matching theme string in Settings → Appearance |
 | [CSS](ports/css/) | Include the matching CSS custom properties |
 
 Install the palette with `npm install cappulune`. Use `cappulune/cappulune.css` for the CSS variables or `cappulune/palette.json` for the six palettes as data.
