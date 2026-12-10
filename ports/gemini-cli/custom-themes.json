@@ -1,0 +1,216 @@
+{
+  "ui": {
+    "customThemes": {
+      "Cappulune Foam": {
+        "name": "Cappulune Foam",
+        "type": "custom",
+        "background": {
+          "primary": "#F1EAE1",
+          "diff": {
+            "added": "#DBD8C9",
+            "removed": "#E5D3CB"
+          }
+        },
+        "text": {
+          "primary": "#43362E",
+          "secondary": "#5D5556",
+          "link": "#206574",
+          "accent": "#954F27"
+        },
+        "border": {
+          "default": "#DACFC1",
+          "focused": "#206574"
+        },
+        "status": {
+          "success": "#566734",
+          "warning": "#7E5B24",
+          "error": "#9A4542"
+        },
+        "ui": {
+          "comment": "#783817",
+          "symbol": "#4C646E",
+          "gradient": [
+            "#954F27",
+            "#824768",
+            "#206574"
+          ]
+        }
+      },
+      "Cappulune Dirty Light": {
+        "name": "Cappulune Dirty Light",
+        "type": "custom",
+        "background": {
+          "primary": "#E6DDD1",
+          "diff": {
+            "added": "#CFCCBB",
+            "removed": "#DAC7BC"
+          }
+        },
+        "text": {
+          "primary": "#3A2D25",
+          "secondary": "#555052",
+          "link": "#195B6A",
+          "accent": "#884A28"
+        },
+        "border": {
+          "default": "#CCC0AF",
+          "focused": "#195B6A"
+        },
+        "status": {
+          "success": "#456132",
+          "warning": "#735419",
+          "error": "#903F3A"
+        },
+        "ui": {
+          "comment": "#783817",
+          "symbol": "#305D69",
+          "gradient": [
+            "#884A28",
+            "#793E65",
+            "#195B6A"
+          ]
+        }
+      },
+      "Cappulune Dirty Dark": {
+        "name": "Cappulune Dirty Dark",
+        "type": "custom",
+        "background": {
+          "primary": "#37302D",
+          "diff": {
+            "added": "#4C4B3F",
+            "removed": "#54423F"
+          }
+        },
+        "text": {
+          "primary": "#EAE3DB",
+          "secondary": "#B7B4AF",
+          "link": "#7DCBBE",
+          "accent": "#E6A378"
+        },
+        "border": {
+          "default": "#504641",
+          "focused": "#7DCBBE"
+        },
+        "status": {
+          "success": "#AEC590",
+          "warning": "#DBC28E",
+          "error": "#D7938F"
+        },
+        "ui": {
+          "comment": "#73DDB9",
+          "symbol": "#94C2CB",
+          "gradient": [
+            "#E6A378",
+            "#D8A0C2",
+            "#7DCBBE"
+          ]
+        }
+      },
+      "Cappulune Lungo": {
+        "name": "Cappulune Lungo",
+        "type": "custom",
+        "background": {
+          "primary": "#392B21",
+          "diff": {
+            "added": "#4C4432",
+            "removed": "#553E34"
+          }
+        },
+        "text": {
+          "primary": "#E9D5BE",
+          "secondary": "#BEB19C",
+          "link": "#89A9AE",
+          "accent": "#DAA063"
+        },
+        "border": {
+          "default": "#523D30",
+          "focused": "#89A9AE"
+        },
+        "status": {
+          "success": "#A4B782",
+          "warning": "#E0BE73",
+          "error": "#D6928C"
+        },
+        "ui": {
+          "comment": "#78CAF4",
+          "symbol": "#91AAA9",
+          "gradient": [
+            "#DAA063",
+            "#C097BB",
+            "#89A9AE"
+          ]
+        }
+      },
+      "Cappulune Espresso": {
+        "name": "Cappulune Espresso",
+        "type": "custom",
+        "background": {
+          "primary": "#271D19",
+          "diff": {
+            "added": "#3E3930",
+            "removed": "#48312B"
+          }
+        },
+        "text": {
+          "primary": "#E0D4C6",
+          "secondary": "#B5AAA2",
+          "link": "#95B0C9",
+          "accent": "#E5A16D"
+        },
+        "border": {
+          "default": "#3D3028",
+          "focused": "#95B0C9"
+        },
+        "status": {
+          "success": "#A7B798",
+          "warning": "#DDB47D",
+          "error": "#DE8A7F"
+        },
+        "ui": {
+          "comment": "#78CAF4",
+          "symbol": "#9BAEB8",
+          "gradient": [
+            "#E5A16D",
+            "#C495AE",
+            "#95B0C9"
+          ]
+        }
+      },
+      "Cappulune Ristretto": {
+        "name": "Cappulune Ristretto",
+        "type": "custom",
+        "background": {
+          "primary": "#181412",
+          "diff": {
+            "added": "#2F302A",
+            "removed": "#382828"
+          }
+        },
+        "text": {
+          "primary": "#DAD3CF",
+          "secondary": "#ABA5AA",
+          "link": "#90A4C2",
+          "accent": "#C79A87"
+        },
+        "border": {
+          "default": "#292627",
+          "focused": "#90A4C2"
+        },
+        "status": {
+          "success": "#99B197",
+          "warning": "#C6AF81",
+          "error": "#CC818B"
+        },
+        "ui": {
+          "comment": "#78CAF4",
+          "symbol": "#94A9B8",
+          "gradient": [
+            "#C79A87",
+            "#C296CD",
+            "#90A4C2"
+          ]
+        }
+      }
+    }
+  }
+}

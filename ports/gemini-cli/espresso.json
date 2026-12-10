@@ -1,0 +1,41 @@
+{
+  "ui": {
+    "customThemes": {
+      "Cappulune Espresso": {
+        "name": "Cappulune Espresso",
+        "type": "custom",
+        "background": {
+          "primary": "#271D19",
+          "diff": {
+            "added": "#3E3930",
+            "removed": "#48312B"
+          }
+        },
+        "text": {
+          "primary": "#E0D4C6",
+          "secondary": "#B5AAA2",
+          "link": "#95B0C9",
+          "accent": "#E5A16D"
+        },
+        "border": {
+          "default": "#3D3028",
+          "focused": "#95B0C9"
+        },
+        "status": {
+          "success": "#A7B798",
+          "warning": "#DDB47D",
+          "error": "#DE8A7F"
+        },
+        "ui": {
+          "comment": "#78CAF4",
+          "symbol": "#9BAEB8",
+          "gradient": [
+            "#E5A16D",
+            "#C495AE",
+            "#95B0C9"
+          ]
+        }
+      }
+    }
+  }
+}

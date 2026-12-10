@@ -1,0 +1,17 @@
+{
+  "name": "Cappulune Dirty Dark",
+  "base": "dark",
+  "overrides": {
+    "claude": "#E6A378",
+    "text": "#EAE3DB",
+    "secondaryText": "#B7B4AF",
+    "background": "#37302D",
+    "border": "#504641",
+    "promptBorder": "#5E524D",
+    "error": "#D7938F",
+    "success": "#AEC590",
+    "warning": "#DBC28E",
+    "diffAdded": "#4C4B3F",
+    "diffRemoved": "#54423F"
+  }
+}

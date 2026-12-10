@@ -1,0 +1,41 @@
+{
+  "ui": {
+    "customThemes": {
+      "Cappulune Dirty Light": {
+        "name": "Cappulune Dirty Light",
+        "type": "custom",
+        "background": {
+          "primary": "#E6DDD1",
+          "diff": {
+            "added": "#CFCCBB",
+            "removed": "#DAC7BC"
+          }
+        },
+        "text": {
+          "primary": "#3A2D25",
+          "secondary": "#555052",
+          "link": "#195B6A",
+          "accent": "#884A28"
+        },
+        "border": {
+          "default": "#CCC0AF",
+          "focused": "#195B6A"
+        },
+        "status": {
+          "success": "#456132",
+          "warning": "#735419",
+          "error": "#903F3A"
+        },
+        "ui": {
+          "comment": "#783817",
+          "symbol": "#305D69",
+          "gradient": [
+            "#884A28",
+            "#793E65",
+            "#195B6A"
+          ]
+        }
+      }
+    }
+  }
+}

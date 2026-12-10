@@ -1,0 +1,41 @@
+{
+  "ui": {
+    "customThemes": {
+      "Cappulune Ristretto": {
+        "name": "Cappulune Ristretto",
+        "type": "custom",
+        "background": {
+          "primary": "#181412",
+          "diff": {
+            "added": "#2F302A",
+            "removed": "#382828"
+          }
+        },
+        "text": {
+          "primary": "#DAD3CF",
+          "secondary": "#ABA5AA",
+          "link": "#90A4C2",
+          "accent": "#C79A87"
+        },
+        "border": {
+          "default": "#292627",
+          "focused": "#90A4C2"
+        },
+        "status": {
+          "success": "#99B197",
+          "warning": "#C6AF81",
+          "error": "#CC818B"
+        },
+        "ui": {
+          "comment": "#78CAF4",
+          "symbol": "#94A9B8",
+          "gradient": [
+            "#C79A87",
+            "#C296CD",
+            "#90A4C2"
+          ]
+        }
+      }
+    }
+  }
+}

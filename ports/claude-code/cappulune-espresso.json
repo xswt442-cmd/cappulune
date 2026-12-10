@@ -1,0 +1,17 @@
+{
+  "name": "Cappulune Espresso",
+  "base": "dark",
+  "overrides": {
+    "claude": "#E5A16D",
+    "text": "#E0D4C6",
+    "secondaryText": "#B5AAA2",
+    "background": "#271D19",
+    "border": "#3D3028",
+    "promptBorder": "#4B3B32",
+    "error": "#DE8A7F",
+    "success": "#A7B798",
+    "warning": "#DDB47D",
+    "diffAdded": "#3E3930",
+    "diffRemoved": "#48312B"
+  }
+}

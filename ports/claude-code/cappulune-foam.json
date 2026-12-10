@@ -1,0 +1,17 @@
+{
+  "name": "Cappulune Foam",
+  "base": "light",
+  "overrides": {
+    "claude": "#954F27",
+    "text": "#43362E",
+    "secondaryText": "#5D5556",
+    "background": "#F1EAE1",
+    "border": "#DACFC1",
+    "promptBorder": "#CCBFB0",
+    "error": "#9A4542",
+    "success": "#566734",
+    "warning": "#7E5B24",
+    "diffAdded": "#DBD8C9",
+    "diffRemoved": "#E5D3CB"
+  }
+}

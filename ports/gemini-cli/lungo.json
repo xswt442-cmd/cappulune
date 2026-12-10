@@ -1,0 +1,41 @@
+{
+  "ui": {
+    "customThemes": {
+      "Cappulune Lungo": {
+        "name": "Cappulune Lungo",
+        "type": "custom",
+        "background": {
+          "primary": "#392B21",
+          "diff": {
+            "added": "#4C4432",
+            "removed": "#553E34"
+          }
+        },
+        "text": {
+          "primary": "#E9D5BE",
+          "secondary": "#BEB19C",
+          "link": "#89A9AE",
+          "accent": "#DAA063"
+        },
+        "border": {
+          "default": "#523D30",
+          "focused": "#89A9AE"
+        },
+        "status": {
+          "success": "#A4B782",
+          "warning": "#E0BE73",
+          "error": "#D6928C"
+        },
+        "ui": {
+          "comment": "#78CAF4",
+          "symbol": "#91AAA9",
+          "gradient": [
+            "#DAA063",
+            "#C097BB",
+            "#89A9AE"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -42,9 +42,16 @@
 
 | 平台 | 使用方式 |
 | --- | --- |
-| [VS Code](ports/vscode/) | 从[最新发布](https://github.com/xswt442-cmd/cappulune/releases/latest)下载并安装 VSIX |
-| [Windows Terminal](ports/windows-terminal/) | 复制对应风味的 JSON 配色方案导入设置 |
+| [VS Code](ports/vscode/) | 从[最新发布](https://github.com/xswt442-cmd/cappulune/releases/latest)下载并安装 VSIX（同样兼容 Cursor、Windsurf、Kiro 等 VS Code 系 IDE） |
+| [Zed](ports/zed/) | 将 `cappulune.json` 复制到 `~/.config/zed/themes/` |
 | [Codex Desktop](ports/codex-desktop/) | 在 Settings → Appearance 中导入对应主题串 |
+| [Cherry Studio](ports/cherry-studio/) | 将对应 CSS 粘贴到 设置 → 外观 → 自定义 CSS |
+| [OpenCode（TUI）](ports/opencode/) | 将 JSON 主题复制到 `~/.config/opencode/themes/` |
+| [OpenCode Desktop](ports/opencode-desktop/) | 双模 `desktop-theme.json`，适用于 GUI 插件注册或上游收录 |
+| [Claude Code](ports/claude-code/) | 将 JSON 主题复制到 `~/.claude/themes/` |
+| [Gemini CLI](ports/gemini-cli/) | 将 `ui.customThemes` 合并到 `~/.gemini/settings.json` |
+| [Aider](ports/aider/) | 将对应 YAML 片段合并到 `~/.aider.conf.yml` |
+| [终端全家桶](ports/) | 覆盖 [Windows Terminal](ports/windows-terminal/)、[Warp](ports/warp/)、[Ghostty](ports/ghostty/)、[WezTerm](ports/wezterm/)、[Kitty](ports/kitty/) 与 [Alacritty](ports/alacritty/) |
 | [CSS](ports/css/) | 直接引入对应的 CSS 变量表 |
 
 > 浅色变体的部分强调色对比度低于 4.5:1。当前保留设计原色，请在实际界面中检查搭配。

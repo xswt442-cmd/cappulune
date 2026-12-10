@@ -1,0 +1,17 @@
+{
+  "name": "Cappulune Lungo",
+  "base": "dark",
+  "overrides": {
+    "claude": "#DAA063",
+    "text": "#E9D5BE",
+    "secondaryText": "#BEB19C",
+    "background": "#392B21",
+    "border": "#523D30",
+    "promptBorder": "#604939",
+    "error": "#D6928C",
+    "success": "#A4B782",
+    "warning": "#E0BE73",
+    "diffAdded": "#4C4432",
+    "diffRemoved": "#553E34"
+  }
+}

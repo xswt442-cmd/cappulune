@@ -1,0 +1,17 @@
+{
+  "name": "Cappulune Dirty Light",
+  "base": "light",
+  "overrides": {
+    "claude": "#884A28",
+    "text": "#3A2D25",
+    "secondaryText": "#555052",
+    "background": "#E6DDD1",
+    "border": "#CCC0AF",
+    "promptBorder": "#BCAEA0",
+    "error": "#903F3A",
+    "success": "#456132",
+    "warning": "#735419",
+    "diffAdded": "#CFCCBB",
+    "diffRemoved": "#DAC7BC"
+  }
+}

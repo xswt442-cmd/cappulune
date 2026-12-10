@@ -1,0 +1,17 @@
+{
+  "name": "Cappulune Ristretto",
+  "base": "dark",
+  "overrides": {
+    "claude": "#C79A87",
+    "text": "#DAD3CF",
+    "secondaryText": "#ABA5AA",
+    "background": "#181412",
+    "border": "#292627",
+    "promptBorder": "#343031",
+    "error": "#CC818B",
+    "success": "#99B197",
+    "warning": "#C6AF81",
+    "diffAdded": "#2F302A",
+    "diffRemoved": "#382828"
+  }
+}

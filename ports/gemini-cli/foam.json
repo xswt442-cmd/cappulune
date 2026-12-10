@@ -1,0 +1,41 @@
+{
+  "ui": {
+    "customThemes": {
+      "Cappulune Foam": {
+        "name": "Cappulune Foam",
+        "type": "custom",
+        "background": {
+          "primary": "#F1EAE1",
+          "diff": {
+            "added": "#DBD8C9",
+            "removed": "#E5D3CB"
+          }
+        },
+        "text": {
+          "primary": "#43362E",
+          "secondary": "#5D5556",
+          "link": "#206574",
+          "accent": "#954F27"
+        },
+        "border": {
+          "default": "#DACFC1",
+          "focused": "#206574"
+        },
+        "status": {
+          "success": "#566734",
+          "warning": "#7E5B24",
+          "error": "#9A4542"
+        },
+        "ui": {
+          "comment": "#783817",
+          "symbol": "#4C646E",
+          "gradient": [
+            "#954F27",
+            "#824768",
+            "#206574"
+          ]
+        }
+      }
+    }
+  }
+}
