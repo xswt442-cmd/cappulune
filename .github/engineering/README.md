@@ -13,7 +13,7 @@ Cappulune is a design project with a small amount of supporting code. Add infras
 
 The [CI workflow](../workflows/ci.yml) checks the generated ports, builds the site, and checks npm packaging. It uploads the VSIX and palette files as an Actions artifact. Install the VSIX from a successful run to test the themes before releasing.
 
-Set the VS Code extension version in [the generator](../../scripts/generate.py) and the npm version in [the package manifest](../../package.json). Regenerate the ports and add a version heading such as `## v0.0.1` to [the changelog](../../CHANGELOG.md). After the release commit passes CI, push the matching tag. The [release workflow](../workflows/release.yml) uses that changelog section as the release notes and attaches the VSIX, Windows Terminal schemes, CSS and palette JSON.
+Set the version in the [npm manifest](../../package.json), regenerate the ports, and add a matching [changelog](../../CHANGELOG.md) entry. After CI passes, push the matching tag. The release includes the VSIX, Windows Terminal schemes, CSS, palette JSON and complete ports archive.
 
 Configure Trusted Publishing for `xswt442-cmd/cappulune` and `publish.yml` in each registry, leaving the environment field blank. Once the GitHub Release is public, run the [publish workflow](../workflows/publish.yml) from `main`, enter the release tag, and select a registry. Marketplace publishes the VSIX from GitHub. npm publishes the package from the tag.
 

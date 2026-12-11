@@ -45,9 +45,10 @@
 | [VS Code](ports/vscode/) | 从[最新发布](https://github.com/xswt442-cmd/cappulune/releases/latest)下载并安装 VSIX（同样兼容 Cursor、Windsurf、Kiro 等 VS Code 系 IDE） |
 | [Zed](ports/zed/) | 将 `cappulune.json` 复制到 `~/.config/zed/themes/` |
 | [Codex Desktop](ports/codex-desktop/) | 在 Settings → Appearance 中导入对应主题串 |
+| [Codex CLI](ports/codex-cli/) | 六套代码块和 diff 高亮主题，通过 `/theme` 选择 |
 | [Cherry Studio](ports/cherry-studio/) | 将对应 CSS 粘贴到 设置 → 外观 → 自定义 CSS |
 | [OpenCode（TUI）](ports/opencode/) | 将 JSON 主题复制到 `~/.config/opencode/themes/` |
-| [OpenCode Desktop](ports/opencode-desktop/) | 双模 `desktop-theme.json`，适用于 GUI 插件注册或上游收录 |
+| [OpenCode Desktop](ports/opencode-desktop/) | 通过 `cappulune` npm 插件安装四组深浅配色 |
 | [Claude Code](ports/claude-code/) | 将 JSON 主题复制到 `~/.claude/themes/` |
 | [Gemini CLI](ports/gemini-cli/) | 将 `ui.customThemes` 合并到 `~/.gemini/settings.json` |
 | [Aider](ports/aider/) | 将对应 YAML 片段合并到 `~/.aider.conf.yml` |

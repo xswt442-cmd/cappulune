@@ -43,6 +43,7 @@ jobs:
           cp palettes/cappulune.json release/cappulune.json
           cp ports/css/cappulune.css release/cappulune.css
           cp ports/windows-terminal/schemes.json release/cappulune-windows-terminal.json
+          git archive --format=zip --output=release/cappulune-ports.zip HEAD ports palettes/cappulune.json LICENSE
       - name: Check npm package
         run: npm pack . --dry-run
       - uses: actions/upload-artifact@v6

@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import plistlib
 import re
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -351,7 +352,7 @@ def opencode_desktop_variant(variant, c, accent):
     }
 
 
-def opencode_tui(variant, c, accent):
+def opencode_tui_v1(variant, c, accent):
     syntax = variant["syntax"]
     diff_weight = 0.16 if variant["dark"] else 0.14
     defs = {**c, "comment": variant["commentForeground"],
@@ -416,6 +417,68 @@ def opencode_tui(variant, c, accent):
     }
 
 
+def opencode_tui(variant, colors, accent):
+    feedback = {"error": "red", "warning": "yellow", "success": "green", "info": "blue"}
+    colored = {"red": "red", "orange": "peach", "yellow": "yellow", "green": "green",
+               "cyan": "teal", "blue": "blue", "purple": "mauve"}
+    hues = {"gray": dict(zip(range(100, 1000, 100), (colors[key] for key in
+            ("text", "subtext1", "subtext0", "overlay2", "surface2", "surface1", "surface0", "mantle", "base"))))}
+    for hue, role in colored.items():
+        color = colors[role]
+        hues[hue] = {
+            step: mix_hex(color, colors["text"], step / 400) if step < 400
+            else mix_hex(color, colors["base"], (900 - step) / 500)
+            for step in range(100, 1000, 100)
+        }
+    hues.update(neutral="$hue.gray", interactive="$hue.accent",
+                accent="$hue.cyan" if accent == "teal" else "$hue.blue")
+    syntax = {**variant["syntax"], "variable": "text", "number": "peach",
+              "operator": "sky", "punctuation": "subtext1"}
+    diffs = {"added": colors["green"], "removed": colors["red"]}
+    fills = {key: mix_hex(value, colors["base"], 0.16) for key, value in diffs.items()}
+    markdown = {"text": "text", "heading": "blue", "link": "blue", "linkText": "sapphire",
+                "code": "green", "blockQuote": "subtext1", "emphasis": "yellow", "strong": "peach",
+                "horizontalRule": "overlay2", "listItem": "blue", "listEnumeration": "teal",
+                "image": "blue", "imageText": "sapphire", "codeBlock": "text"}
+    base = {
+        "categorical": ["blue", "purple", "green", "orange", "red"],
+        "text": {
+            "base": colors["text"], "muted": colors["subtext0"],
+            "action": {"primary": {"base": colors["text"], "$focused": colors[accent]},
+                       "secondary": {"base": colors["subtext1"]}, "destructive": {"base": colors["base"]}},
+            "formfield": {"base": colors["text"]},
+            "feedback": {key: {"base": colors[role]} for key, role in feedback.items()},
+        },
+        "background": {
+            "base": colors["base"], "selection": colors["surface2"],
+            "raised": {"base": colors["surface0"], "high": colors["surface1"], "max": colors["surface2"]},
+            "action": {"primary": {"base": "transparent", "$focused": colors["surface1"],
+                                   "$hovered": colors["surface0"], "$selected": colors["surface1"]},
+                       "secondary": {"base": "transparent"}, "destructive": {"base": colors["red"]}},
+            "formfield": {"base": colors["mantle"]},
+            "feedback": {key: {"base": colors["base"]} for key in feedback},
+        },
+        "border": {"base": colors["surface2"]}, "scrollbar": {"base": colors["overlay1"]},
+        "syntax": {key: colors[syntax[key]] for key in
+                   ("keyword", "function", "variable", "string", "number", "type", "operator", "punctuation")},
+        "markdown": {key: colors[role] for key, role in markdown.items()},
+        "diff": {"text": {**diffs, "context": colors["subtext0"], "hunkHeader": colors["mauve"]},
+                 "background": {**fills, "context": colors["base"]}, "highlight": diffs,
+                 "lineNumber": {"text": colors["subtext0"], "background": fills}},
+    }
+    base["syntax"]["comment"] = variant["commentForeground"]
+    return {"base": base, variant["mode"]: {"hue": hues}}
+
+
+def codex_cli(editor):
+    colors = editor["colors"]
+    settings = [{"settings": {"background": colors["editor.background"], "foreground": colors["editor.foreground"]}}]
+    for token in editor["tokenColors"]:
+        scope = token["scope"]
+        settings.append({**token, "scope": ", ".join(scope) if isinstance(scope, list) else scope})
+    return plistlib.dumps({"name": editor["name"], "settings": settings}, sort_keys=False).decode("utf-8")
+
+
 def claude_code(name, variant, c, accent):
     diff_weight = 0.18 if variant["dark"] else 0.14
     return {
@@ -424,10 +487,11 @@ def claude_code(name, variant, c, accent):
         "overrides": {
             "claude": c["peach"],
             "text": c["text"],
-            "secondaryText": c["subtext0"],
-            "background": c["base"],
-            "border": c["surface1"],
-            "promptBorder": c["surface2"],
+            "inactive": c["subtext0"],
+            "userMessageBackground": c["surface0"],
+            "subtle": c["overlay2"],
+            "permission": c[accent],
+            "promptBorder": c["overlay2"],
             "error": c["red"],
             "success": c["green"],
             "warning": c["yellow"],
@@ -841,7 +905,9 @@ def outputs(variants):
         themes.append({"label": name, "uiTheme": "vs-dark" if dark else "vs", "path": "./" + theme_path})
         syntax = variant["syntax"]
         comment = variant["commentForeground"]
-        result["ports/vscode/" + theme_path] = dump(vscode(name, c, dark, syntax, comment))
+        editor = vscode(name, c, dark, syntax, comment)
+        result["ports/vscode/" + theme_path] = dump(editor)
+        result[f"ports/codex-cli/cappulune-{slug}.tmTheme"] = codex_cli(editor)
         schemes.append({"name": name, "foreground": c["text"], "background": c["base"],
                         "cursorColor": c["rosewater"], "selectionBackground": c["surface1"], **ansi(c, dark)})
         css.append(f':root[data-cappulune="{slug}"], .cappulune-{slug} {{')
@@ -862,6 +928,7 @@ def outputs(variants):
             + "\n"
         )
         result[f"ports/opencode/cappulune-{slug}.json"] = dump(opencode_tui(variant, c, accent))
+        result[f"ports/opencode/v1/cappulune-{slug}.json"] = dump(opencode_tui_v1(variant, c, accent))
         result[f"ports/claude-code/cappulune-{slug}.json"] = dump(claude_code(name, variant, c, accent))
         gemini_entry = gemini_cli_theme(name, variant, c, accent)
         gemini_themes[name] = gemini_entry
@@ -881,14 +948,23 @@ def outputs(variants):
             cherry_studio_block(variants[light_slug], hex_map[light_slug], PRIMARY_ACCENTS[light_slug]),
             cherry_studio_block(variants[dark_slug], hex_map[dark_slug], PRIMARY_ACCENTS[dark_slug]),
         ]) + "\n"
+    desktop_themes = []
     for theme_id, theme_name, light_slug, dark_slug in OPENCODE_DESKTOP_PAIRS:
-        result[f"ports/opencode-desktop/{theme_id}.json"] = dump({
+        desktop = {
             "$schema": "https://opencode.ai/desktop-theme.json",
             "name": theme_name,
             "id": theme_id,
             "light": opencode_desktop_variant(variants[light_slug], hex_map[light_slug], PRIMARY_ACCENTS[light_slug]),
             "dark": opencode_desktop_variant(variants[dark_slug], hex_map[dark_slug], PRIMARY_ACCENTS[dark_slug]),
-        })
+        }
+        result[f"ports/opencode-desktop/{theme_id}.json"] = dump(desktop)
+        desktop_themes.append(desktop)
+    result["ports/opencode-desktop/gui-experimental.cjs"] = (
+        'const { Plugin, Theme } = require("@opencode/plugin/gui");\n'
+        + "const themes = " + dump(desktop_themes).rstrip() + ";\n"
+        + "exports.default = Plugin.define({\n  setup(ctx) {\n"
+        + "    for (const theme of themes) ctx.add(Theme, theme);\n  },\n});\n"
+    )
     result["ports/gemini-cli/custom-themes.json"] = dump({"ui": {"customThemes": gemini_themes}})
     result["ports/zed/cappulune.json"] = dump({
         "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
@@ -917,7 +993,8 @@ def outputs(variants):
     })
     result["ports/vscode/package.json"] = dump({
         "name": "cappulune", "displayName": "Cappulune", "description": "Warm coffee-inspired color themes.",
-        "version": "0.0.3", "publisher": "xswt", "license": "MIT",
+        "version": json.loads((ROOT / "package.json").read_text(encoding="utf-8"))["version"],
+        "publisher": "xswt", "license": "MIT",
         "engines": {"vscode": "^1.80.0"}, "categories": ["Themes"],
         "repository": {"type": "git", "url": "https://github.com/xswt442-cmd/cappulune.git"},
         "contributes": {"themes": themes}

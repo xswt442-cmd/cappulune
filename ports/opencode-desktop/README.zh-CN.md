@@ -9,6 +9,6 @@
 | Cappulune Espresso | Foam | Espresso | [cappulune-espresso.json](cappulune-espresso.json) |
 | Cappulune Ristretto | Foam | Ristretto | [cappulune-ristretto.json](cappulune-ristretto.json) |
 
-当前 OpenCode Desktop 在构建期打包内置主题，暂不自动扫描 `~/.config/opencode/themes/`。这些 JSON 适用于通过实验性 `@opencode/plugin/gui` 插件（`ctx.add(Theme, theme)`）注册加载，或提交至上游 `anomalyco/opencode` 收录。
+在 OpenCode Desktop 2.x 的全局 `opencode.json` 或 `opencode.jsonc` 中，将 `"cappulune@0.0.4"` 加入 `plugins` 数组。重新打开应用，在 **Settings → Appearance → Theme** 选择风味。
 
 如果使用 OpenCode 终端 TUI，请改用 [ports/opencode](../opencode/)。[English](README.md)

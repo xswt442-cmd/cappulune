@@ -45,9 +45,10 @@ Five flavors, six variants. `Dirty` comes in both light and dark versions.
 | [VS Code](ports/vscode/) | Install the VSIX from the [latest release](https://github.com/xswt442-cmd/cappulune/releases/latest) (also works in Cursor, Windsurf, Kiro and other VS Code forks) |
 | [Zed](ports/zed/) | Copy `cappulune.json` into `~/.config/zed/themes/` |
 | [Codex Desktop](ports/codex-desktop/) | Import the matching theme string in Settings → Appearance |
+| [Codex CLI](ports/codex-cli/) | Six code and diff themes available through `/theme` |
 | [Cherry Studio](ports/cherry-studio/) | Paste the matching CSS into Settings → Appearance → Custom CSS |
 | [OpenCode (TUI)](ports/opencode/) | Copy JSON theme(s) into `~/.config/opencode/themes/` |
-| [OpenCode Desktop](ports/opencode-desktop/) | Dual-mode `desktop-theme.json` files for GUI plugin registration or upstream bundling |
+| [OpenCode Desktop](ports/opencode-desktop/) | Install four light/dark pairs with the `cappulune` npm plugin |
 | [Claude Code](ports/claude-code/) | Copy JSON theme(s) into `~/.claude/themes/` |
 | [Gemini CLI](ports/gemini-cli/) | Merge `ui.customThemes` into `~/.gemini/settings.json` |
 | [Aider](ports/aider/) | Merge the matching YAML snippet into `~/.aider.conf.yml` |

@@ -9,6 +9,6 @@ Desktop theme JSON files following the `anomalyco/opencode` `desktop-theme.schem
 | Cappulune Espresso | Foam | Espresso | [cappulune-espresso.json](cappulune-espresso.json) |
 | Cappulune Ristretto | Foam | Ristretto | [cappulune-ristretto.json](cappulune-ristretto.json) |
 
-OpenCode Desktop currently bundles built-in themes at build time and does not auto-load `~/.config/opencode/themes/` like OpenCode TUI does. Use these JSON files either by registering them through an `@opencode/plugin/gui` plugin (`ctx.add(Theme, theme)`) or when contributing built-in themes to upstream `anomalyco/opencode`.
+In OpenCode Desktop 2.x, add `"cappulune@0.0.4"` to the `plugins` array in your global `opencode.json` or `opencode.jsonc`. Reopen the app and select a flavor in **Settings → Appearance → Theme**.
 
 For the terminal TUI (`~/.config/opencode/themes/`), use [ports/opencode](../opencode/) instead. [简体中文](README.zh-CN.md)

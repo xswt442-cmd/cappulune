@@ -7,8 +7,9 @@ All ports are generated from [the canonical palette](../palettes/cappulune.json)
 | [VS Code](vscode/) | Editor / IDE | Six editor and syntax themes (also works in Cursor, Windsurf, Kiro, etc.) |
 | [Zed](zed/) | Editor / Agent | Single `v0.2.0` JSON bundle with all six variants |
 | [Codex Desktop](codex-desktop/) | Agent Desktop | Six importable app theme strings |
+| [Codex CLI](codex-cli/) | Agent CLI / TUI | Six code and diff themes available through `/theme` |
 | [Cherry Studio](cherry-studio/) | Agent Desktop | Custom CSS variables for Cherry Studio v2.x (6 flavors + 2 light/dark pairs) |
-| [OpenCode Desktop](opencode-desktop/) | Agent Desktop | Four dual-mode `desktop-theme.json` files |
+| [OpenCode Desktop](opencode-desktop/) | Agent Desktop | Install four light/dark pairs with the `cappulune` npm plugin |
 | [OpenCode (TUI)](opencode/) | Agent CLI / TUI | Six `theme.json` files for `~/.config/opencode/themes/` |
 | [Claude Code](claude-code/) | Agent CLI / TUI | Six custom theme JSON files for `~/.claude/themes/` |
 | [Gemini CLI](gemini-cli/) | Agent CLI / TUI | `ui.customThemes` JSON snippets for `~/.gemini/settings.json` |

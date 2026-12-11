@@ -50,4 +50,4 @@ jobs:
           gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag \
             --title "Cappulune $GITHUB_REF_NAME" --notes-file release/notes.md \
             "release/cappulune-${GITHUB_REF_NAME#v}.vsix" \
-            release/cappulune-windows-terminal.json release/cappulune.css release/cappulune.json
+            release/cappulune-windows-terminal.json release/cappulune.css release/cappulune.json release/cappulune-ports.zip

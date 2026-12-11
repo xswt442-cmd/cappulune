@@ -32,6 +32,9 @@ export const copy = {
         ide: "Editor",
       },
       variant: "Preview theme",
+      copyCodex: "Copy Codex Desktop theme",
+      copied: " Copied",
+      manualCopy: "Select and copy the theme string",
     },
     regular: {
       brand: "Coffee Lab",
@@ -176,6 +179,9 @@ export const copy = {
         ide: "编辑器",
       },
       variant: "预览变体",
+      copyCodex: "复制 Codex Desktop 主题",
+      copied: " 已复制",
+      manualCopy: "选中并复制主题串",
     },
     regular: {
       brand: "咖啡实验室",

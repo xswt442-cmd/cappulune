@@ -1,6 +1,6 @@
 {
   "name": "cappulune",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "description": "Six coffee-inspired color palettes, available as CSS variables and JSON.",
   "license": "MIT",
   "repository": {
@@ -9,9 +9,11 @@
   },
   "files": [
     "palettes/cappulune.json",
-    "ports/css/cappulune.css"
+    "ports/css/cappulune.css",
+    "ports/opencode-desktop/gui-experimental.cjs"
   ],
   "exports": {
+    "./gui-experimental": "./ports/opencode-desktop/gui-experimental.cjs",
     "./palette.json": "./palettes/cappulune.json",
     "./cappulune.css": "./ports/css/cappulune.css"
   },

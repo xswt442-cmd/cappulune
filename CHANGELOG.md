@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.0.4
+
+- Install the four paired OpenCode Desktop themes with the `cappulune` npm plugin, or use the six OpenCode 2 CLI themes. OpenCode 1.x files are available in `ports/opencode/v1/`.
+- Added six Codex CLI TextMate themes for code blocks and diffs. The website can now copy the previewed flavor for Codex Desktop.
+- Updated Claude Code colors for secondary text, message backgrounds, dividers, and permission prompts.
+- Download `cappulune-ports.zip` for the complete collection and installation guides.
+
 ## v0.0.3
 
 - Added Agent desktop ports: Codex Desktop (`codex-theme-v1`), Cherry Studio v2.x (public semantic Custom CSS), and OpenCode Desktop (`desktop-theme.json`).

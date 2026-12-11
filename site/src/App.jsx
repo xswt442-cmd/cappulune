@@ -20,13 +20,15 @@ import {
   variantEntries,
 } from "./data.js";
 import { copy } from "./copy.js";
+import codexThemes from "../../ports/codex-desktop/themes.json";
+import project from "../../package.json";
 import RegularView from "./views/RegularView.jsx";
 import AgentView from "./views/AgentView.jsx";
 import IdeView from "./views/IdeView.jsx";
 
 const LANGS = ["en", "zh-CN"];
 const VIEWS = ["regular", "agent", "ide"];
-const releaseTag = "v0.0.3";
+const releaseTag = `v${project.version}`;
 
 const linkTargets = {
   github: repoUrl,
@@ -114,6 +116,30 @@ function useSlidingIndicator(containerRef, activeKey) {
   }, [activeKey, containerRef]);
 
   return style;
+}
+
+function CopyCodexTheme({ variant, text }) {
+  const [status, setStatus] = useState("");
+  const theme = codexThemes.variants[variant.slug].theme;
+  async function copyTheme() {
+    try {
+      await navigator.clipboard.writeText(theme);
+      setStatus("copied");
+    } catch {
+      setStatus("manual");
+    }
+  }
+  return (
+    <div>
+      <button type="button" className="button-secondary" onClick={copyTheme}>
+        {text.copyCodex} · {variant.name}
+      </button>
+      <span role="status">{status === "copied" && text.copied}</span>
+      {status === "manual" && (
+        <label>{text.manualCopy}<input readOnly value={theme} onFocus={event => event.target.select()} /></label>
+      )}
+    </div>
+  );
 }
 
 export default function App() {
@@ -359,6 +385,7 @@ export default function App() {
               <IdeView text={text.ide} variant={previewVariant} />
             </Tabs.Content>
           </Tabs.Root>
+          <CopyCodexTheme key={previewSlug} variant={previewVariant} text={text.preview} />
         </section>
 
         <section className="links-section" id="links">
