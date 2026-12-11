@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo/cappulune-256.png" alt="Cappulune" width="136">
+  <img src="logo/transparent-bg/cappulune-logo-256.png" alt="Cappulune" width="136">
 </p>
 
 <h1 align="center">Cappulune</h1>

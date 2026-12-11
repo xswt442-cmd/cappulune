@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import heroLogoUrl from "../../logo/cappulune-512.webp";
+import heroLogoUrl from "../../logo/transparent-bg/cappulune-logo-512.webp";
 import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
 import * as Tabs from "@radix-ui/react-tabs";
 import * as ToggleGroup from "@radix-ui/react-toggle-group";

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Reorganized logo assets into `logo/transparent-bg/` and `logo/light-bg/`, with complete icon and logo sizes up to 1024px.
+
 ## v0.0.4
 
 - Install the four paired OpenCode Desktop themes with the `cappulune` npm plugin, or use the six OpenCode 2 CLI themes. OpenCode 1.x files are available in `ports/opencode/v1/`.
@@ -12,7 +16,7 @@
 - Added Agent desktop ports: Codex Desktop (`codex-theme-v1`), Cherry Studio v2.x (public semantic Custom CSS), and OpenCode Desktop (`desktop-theme.json`).
 - Added Agent CLI / TUI and editor ports: OpenCode TUI, Claude Code, Gemini CLI, Aider, and Zed (`v0.2.0` single-file bundle).
 - Added terminal ports for Warp, Ghostty, WezTerm, Kitty, and Alacritty alongside Windows Terminal.
-- Added dark-background app icon assets under `logo/dark-bg/`.
+- Added dark-background app icon assets.
 - Updated the showcase site with frosted translucent surfaces, damped sliding controls, and fixed preview text inheritance across mixed light/dark themes.
 
 ## v0.0.2

@@ -1,5 +1,5 @@
 import palette from "../../palettes/cappulune.json";
-import logoUrl from "../../logo/cappulune-256.png";
+import logoUrl from "../../logo/transparent-bg/cappulune-logo-256.png";
 import cSource from "../../samples/c.c?raw";
 import cppSource from "../../samples/cpp.cpp?raw";
 import cssSource from "../../samples/css.css?raw";
