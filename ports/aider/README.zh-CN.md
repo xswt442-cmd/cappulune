@@ -1,12 +1,13 @@
 # Aider
 
-六套适用于 Aider（`.aider.conf.yml`）的 YAML 配色配置片段。
+七套适用于 Aider（`.aider.conf.yml`）的 YAML 配色配置片段。
 
 | 风味 | 模式 | 文件 |
 | --- | --- | --- |
 | Foam | 浅色 | [foam.aider.conf.yml](foam.aider.conf.yml) |
-| Dirty Light | 浅色 | [dirty-light.aider.conf.yml](dirty-light.aider.conf.yml) |
-| Dirty Dark | 深色 | [dirty-dark.aider.conf.yml](dirty-dark.aider.conf.yml) |
+| Cappuccino Light | 浅色 | [cappuccino-light.aider.conf.yml](cappuccino-light.aider.conf.yml) |
+| Cappuccino Dark | 深色 | [cappuccino-dark.aider.conf.yml](cappuccino-dark.aider.conf.yml) |
+| Dirty | 深色 | [dirty.aider.conf.yml](dirty.aider.conf.yml) |
 | Lungo | 深色 | [lungo.aider.conf.yml](lungo.aider.conf.yml) |
 | Espresso | 深色 | [espresso.aider.conf.yml](espresso.aider.conf.yml) |
 | Ristretto | 深色 | [ristretto.aider.conf.yml](ristretto.aider.conf.yml) |

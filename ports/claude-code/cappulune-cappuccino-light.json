@@ -1,0 +1,18 @@
+{
+  "name": "Cappulune Cappuccino Light",
+  "base": "light",
+  "overrides": {
+    "claude": "#884A28",
+    "text": "#3C302B",
+    "inactive": "#66574F",
+    "userMessageBackground": "#E0D3C4",
+    "subtle": "#706154",
+    "permission": "#365F71",
+    "promptBorder": "#706154",
+    "error": "#903F3A",
+    "success": "#456132",
+    "warning": "#735419",
+    "diffAdded": "#D1CBB7",
+    "diffRemoved": "#DCC6B8"
+  }
+}

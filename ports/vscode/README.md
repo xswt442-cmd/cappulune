@@ -1,6 +1,6 @@
 # Cappulune for VS Code
 
-Six themes: Foam, Dirty Light, Dirty Dark, Lungo, Espresso and Ristretto.
+Seven themes: Foam, Cappuccino Light, Cappuccino Dark, Dirty, Lungo, Espresso and Ristretto.
 
 ## Try from source
 
@@ -20,10 +20,10 @@ In the Extension Development Host, open **Preferences: Color Theme** (Ctrl+K Ctr
 
 ## Install
 
-Download `cappulune-0.0.3.vsix` from the [latest GitHub release](https://github.com/xswt442-cmd/cappulune/releases/latest). In the Command Palette, choose **Extensions: Install from VSIX…** and select the file, or run:
+Download `cappulune-0.0.5.vsix` from the [latest GitHub release](https://github.com/xswt442-cmd/cappulune/releases/latest). In the Command Palette, choose **Extensions: Install from VSIX…** and select the file, or run:
 
 ```sh
-code --install-extension cappulune-0.0.3.vsix
+code --install-extension cappulune-0.0.5.vsix
 ```
 
 Select a Cappulune theme under **Preferences: Color Theme**.

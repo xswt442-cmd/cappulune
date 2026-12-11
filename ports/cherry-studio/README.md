@@ -5,11 +5,13 @@ Custom CSS themes for Cherry Studio v2.x (`Settings → Appearance → Custom CS
 | Flavor | Scope | File |
 | --- | --- | --- |
 | Foam | Light (`:root`) | [foam.css](foam.css) |
-| Dirty Light | Light (`:root`) | [dirty-light.css](dirty-light.css) |
-| Dirty Dark | Dark (`.dark`) | [dirty-dark.css](dirty-dark.css) |
+| Cappuccino Light | Light (`:root`) | [cappuccino-light.css](cappuccino-light.css) |
+| Cappuccino Dark | Dark (`.dark`) | [cappuccino-dark.css](cappuccino-dark.css) |
+| Dirty | Dark (`.dark`) | [dirty.css](dirty.css) |
 | Lungo | Dark (`.dark`) | [lungo.css](lungo.css) |
 | Espresso | Dark (`.dark`) | [espresso.css](espresso.css) |
 | Ristretto | Dark (`.dark`) | [ristretto.css](ristretto.css) |
+| Cappuccino pair | Light + Dark | [cappulune-cappuccino.css](cappulune-cappuccino.css) |
 | Dirty pair | Light + Dark | [cappulune-dirty.css](cappulune-dirty.css) |
 | Foam + Espresso pair | Light + Dark | [cappulune-espresso.css](cappulune-espresso.css) |
 

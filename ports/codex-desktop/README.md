@@ -5,8 +5,9 @@ Codex Desktop imports themes directly from Settings → Appearance. This port is
 | Flavor | Variant | File |
 | --- | --- | --- |
 | Foam | Light | [foam.txt](foam.txt) |
-| Dirty Light | Light | [dirty-light.txt](dirty-light.txt) |
-| Dirty Dark | Dark | [dirty-dark.txt](dirty-dark.txt) |
+| Cappuccino Light | Light | [cappuccino-light.txt](cappuccino-light.txt) |
+| Cappuccino Dark | Dark | [cappuccino-dark.txt](cappuccino-dark.txt) |
+| Dirty | Dark | [dirty.txt](dirty.txt) |
 | Lungo | Dark | [lungo.txt](lungo.txt) |
 | Espresso | Dark | [espresso.txt](espresso.txt) |
 | Ristretto | Dark | [ristretto.txt](ristretto.txt) |

@@ -66,8 +66,8 @@ function readLanguage() {
 function systemVariant() {
   if (!window.matchMedia) return defaultVariant;
   const preferred = window.matchMedia("(prefers-color-scheme: dark)").matches
-    ? "dirty-dark"
-    : "dirty-light";
+    ? "cappuccino-dark"
+    : "cappuccino-light";
   return palette.variants[preferred] ? preferred : defaultVariant;
 }
 

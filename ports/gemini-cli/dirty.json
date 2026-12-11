@@ -1,0 +1,41 @@
+{
+  "ui": {
+    "customThemes": {
+      "Cappulune Dirty": {
+        "name": "Cappulune Dirty",
+        "type": "custom",
+        "background": {
+          "primary": "#37302D",
+          "diff": {
+            "added": "#4C4B3F",
+            "removed": "#54423F"
+          }
+        },
+        "text": {
+          "primary": "#EAE3DB",
+          "secondary": "#B7B4AF",
+          "link": "#7DCBBE",
+          "accent": "#E6A378"
+        },
+        "border": {
+          "default": "#504641",
+          "focused": "#7DCBBE"
+        },
+        "status": {
+          "success": "#AEC590",
+          "warning": "#DBC28E",
+          "error": "#D7938F"
+        },
+        "ui": {
+          "comment": "#73DDB9",
+          "symbol": "#94C2CB",
+          "gradient": [
+            "#E6A378",
+            "#D8A0C2",
+            "#7DCBBE"
+          ]
+        }
+      }
+    }
+  }
+}

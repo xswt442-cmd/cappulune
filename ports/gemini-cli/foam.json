@@ -5,34 +5,34 @@
         "name": "Cappulune Foam",
         "type": "custom",
         "background": {
-          "primary": "#F1EAE1",
+          "primary": "#E8E0DC",
           "diff": {
-            "added": "#DBD8C9",
-            "removed": "#E5D3CB"
+            "added": "#D1CEC4",
+            "removed": "#DCC9C5"
           }
         },
         "text": {
-          "primary": "#43362E",
-          "secondary": "#5D5556",
-          "link": "#206574",
-          "accent": "#954F27"
+          "primary": "#403434",
+          "secondary": "#695957",
+          "link": "#395E70",
+          "accent": "#884A28"
         },
         "border": {
-          "default": "#DACFC1",
-          "focused": "#206574"
+          "default": "#CCC0AF",
+          "focused": "#395E70"
         },
         "status": {
-          "success": "#566734",
-          "warning": "#7E5B24",
-          "error": "#9A4542"
+          "success": "#456132",
+          "warning": "#735419",
+          "error": "#903F3A"
         },
         "ui": {
           "comment": "#783817",
-          "symbol": "#4C646E",
+          "symbol": "#305D69",
           "gradient": [
-            "#954F27",
-            "#824768",
-            "#206574"
+            "#884A28",
+            "#814C65",
+            "#395E70"
           ]
         }
       }

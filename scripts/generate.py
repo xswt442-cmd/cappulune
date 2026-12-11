@@ -14,21 +14,24 @@ HEX = re.compile(r"#[0-9A-Fa-f]{6}")
 CODEX_CODE_THEME = "codex"
 PRIMARY_ACCENTS = {
     "foam": "blue",
-    "dirty-light": "blue",
-    "dirty-dark": "teal",
+    "cappuccino-light": "blue",
+    "cappuccino-dark": "blue",
+    "dirty": "teal",
     "lungo": "blue",
     "espresso": "blue",
     "ristretto": "blue",
 }
 CODEX_ACCENTS = PRIMARY_ACCENTS
 OPENCODE_DESKTOP_PAIRS = [
-    ("cappulune-dirty", "Cappulune Dirty", "dirty-light", "dirty-dark"),
+    ("cappulune-cappuccino", "Cappulune Cappuccino", "cappuccino-light", "cappuccino-dark"),
+    ("cappulune-dirty", "Cappulune Dirty", "foam", "dirty"),
     ("cappulune-lungo", "Cappulune Lungo", "foam", "lungo"),
     ("cappulune-espresso", "Cappulune Espresso", "foam", "espresso"),
     ("cappulune-ristretto", "Cappulune Ristretto", "foam", "ristretto"),
 ]
 CHERRY_STUDIO_PAIRS = [
-    ("cappulune-dirty", "dirty-light", "dirty-dark"),
+    ("cappulune-cappuccino", "cappuccino-light", "cappuccino-dark"),
+    ("cappulune-dirty", "foam", "dirty"),
     ("cappulune-espresso", "foam", "espresso"),
 ]
 
@@ -973,7 +976,8 @@ def outputs(variants):
         "themes": zed_themes,
     })
     # A static overview for the GitHub README, using the same canonical colors.
-    rows = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 408" role="img" aria-label="Cappulune palette swatches">']
+    svg_height = len(variants) * 68 + 6
+    rows = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {svg_height}" role="img" aria-label="Cappulune palette swatches">']
     for i, variant in enumerate(variants.values()):
         c = {key: value["hex"] for key, value in variant["colors"].items()}
         y = i * 68

@@ -30,10 +30,10 @@ pre { margin: 0; padding: 12px; background: var(--cappulune-base); overflow: aut
 </style>
 </head>
 <body>
-<header><img src="../logo/transparent-bg/cappulune-logo-128.png" alt=""><h1>Cappulune</h1><p>Five flavors, six variants.</p></header>
+<header><img src="../logo/transparent-bg/cappulune-logo-128.png" alt=""><h1>Cappulune</h1><p>Six flavors, seven variants.</p></header>
 <main id="gallery"></main>
 <script>
-const variants = {"foam":"Foam","dirty-light":"Dirty Light","dirty-dark":"Dirty Dark","lungo":"Lungo","espresso":"Espresso","ristretto":"Ristretto"};
+const variants = {"foam":"Foam","cappuccino-light":"Cappuccino Light","cappuccino-dark":"Cappuccino Dark","dirty":"Dirty","lungo":"Lungo","espresso":"Espresso","ristretto":"Ristretto"};
 const names = "rosewater flamingo pink mauve red maroon peach yellow green teal sky sapphire blue lavender text subtext1 subtext0 overlay2 overlay1 overlay0 surface2 surface1 surface0 base mantle crust".split(" ");
 for (const [slug, name] of Object.entries(variants)) {
   const card = document.createElement("section");

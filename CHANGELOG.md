@@ -2,7 +2,13 @@
 
 ## Unreleased
 
+## v0.0.5
+
+- Added Cappuccino Light and Cappuccino Dark, completing the six-flavor, seven-variant set.
+- Renamed Dirty Dark to Dirty; Dirty Light is replaced by Cappuccino Light.
+- Refined Foam into a cooler cream tone and reworked the light and dark semantic color families for clearer syntax separation.
 - Reorganized logo assets into `logo/transparent-bg/` and `logo/light-bg/`, with complete icon and logo sizes up to 1024px.
+- Updated every port, the preview site and documentation for the new variant set.
 
 ## v0.0.4
 

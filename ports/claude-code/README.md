@@ -1,12 +1,13 @@
 # Claude Code
 
-Six custom CLI theme JSON files for Claude Code (`~/.claude/themes/`).
+Seven custom CLI theme JSON files for Claude Code (`~/.claude/themes/`).
 
 | Flavor | Base | File |
 | --- | --- | --- |
 | Foam | Light | [cappulune-foam.json](cappulune-foam.json) |
-| Dirty Light | Light | [cappulune-dirty-light.json](cappulune-dirty-light.json) |
-| Dirty Dark | Dark | [cappulune-dirty-dark.json](cappulune-dirty-dark.json) |
+| Cappuccino Light | Light | [cappulune-cappuccino-light.json](cappulune-cappuccino-light.json) |
+| Cappuccino Dark | Dark | [cappulune-cappuccino-dark.json](cappulune-cappuccino-dark.json) |
+| Dirty | Dark | [cappulune-dirty.json](cappulune-dirty.json) |
 | Lungo | Dark | [cappulune-lungo.json](cappulune-lungo.json) |
 | Espresso | Dark | [cappulune-espresso.json](cappulune-espresso.json) |
 | Ristretto | Dark | [cappulune-ristretto.json](cappulune-ristretto.json) |

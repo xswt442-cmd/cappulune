@@ -1,0 +1,18 @@
+{
+  "name": "Cappulune Cappuccino Dark",
+  "base": "dark",
+  "overrides": {
+    "claude": "#EBB081",
+    "text": "#F1DFD2",
+    "inactive": "#D6BAB0",
+    "userMessageBackground": "#433735",
+    "subtle": "#A1968E",
+    "permission": "#96C8DB",
+    "promptBorder": "#A1968E",
+    "error": "#D7938F",
+    "success": "#B8CE99",
+    "warning": "#DBC28E",
+    "diffAdded": "#4C483D",
+    "diffRemoved": "#513D3B"
+  }
+}

@@ -1,5 +1,5 @@
 # Kitty
 
-Six theme files for Kitty (`cappulune-foam.conf`, `cappulune-dirty-light.conf`, `cappulune-dirty-dark.conf`, `cappulune-lungo.conf`, `cappulune-espresso.conf`, `cappulune-ristretto.conf`).
+Seven theme files for Kitty (`cappulune-foam.conf`, `cappulune-cappuccino-light.conf`, `cappulune-cappuccino-dark.conf`, `cappulune-dirty.conf`, `cappulune-lungo.conf`, `cappulune-espresso.conf`, `cappulune-ristretto.conf`).
 
-Copy the file you want into `~/.config/kitty/` and add `include cappulune-dirty-dark.conf` to `kitty.conf`. [简体中文](README.zh-CN.md)
+Copy the file you want into `~/.config/kitty/` and add `include cappulune-cappuccino-dark.conf` to `kitty.conf`. [简体中文](README.zh-CN.md)

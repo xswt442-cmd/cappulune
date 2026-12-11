@@ -5,56 +5,21 @@
         "name": "Cappulune Foam",
         "type": "custom",
         "background": {
-          "primary": "#F1EAE1",
+          "primary": "#E8E0DC",
           "diff": {
-            "added": "#DBD8C9",
-            "removed": "#E5D3CB"
+            "added": "#D1CEC4",
+            "removed": "#DCC9C5"
           }
         },
         "text": {
-          "primary": "#43362E",
-          "secondary": "#5D5556",
-          "link": "#206574",
-          "accent": "#954F27"
-        },
-        "border": {
-          "default": "#DACFC1",
-          "focused": "#206574"
-        },
-        "status": {
-          "success": "#566734",
-          "warning": "#7E5B24",
-          "error": "#9A4542"
-        },
-        "ui": {
-          "comment": "#783817",
-          "symbol": "#4C646E",
-          "gradient": [
-            "#954F27",
-            "#824768",
-            "#206574"
-          ]
-        }
-      },
-      "Cappulune Dirty Light": {
-        "name": "Cappulune Dirty Light",
-        "type": "custom",
-        "background": {
-          "primary": "#E6DDD1",
-          "diff": {
-            "added": "#CFCCBB",
-            "removed": "#DAC7BC"
-          }
-        },
-        "text": {
-          "primary": "#3A2D25",
-          "secondary": "#555052",
-          "link": "#195B6A",
+          "primary": "#403434",
+          "secondary": "#695957",
+          "link": "#395E70",
           "accent": "#884A28"
         },
         "border": {
           "default": "#CCC0AF",
-          "focused": "#195B6A"
+          "focused": "#395E70"
         },
         "status": {
           "success": "#456132",
@@ -66,13 +31,83 @@
           "symbol": "#305D69",
           "gradient": [
             "#884A28",
-            "#793E65",
-            "#195B6A"
+            "#814C65",
+            "#395E70"
           ]
         }
       },
-      "Cappulune Dirty Dark": {
-        "name": "Cappulune Dirty Dark",
+      "Cappulune Cappuccino Light": {
+        "name": "Cappulune Cappuccino Light",
+        "type": "custom",
+        "background": {
+          "primary": "#E8DCCD",
+          "diff": {
+            "added": "#D1CBB7",
+            "removed": "#DCC6B8"
+          }
+        },
+        "text": {
+          "primary": "#3C302B",
+          "secondary": "#66574F",
+          "link": "#365F71",
+          "accent": "#884A28"
+        },
+        "border": {
+          "default": "#CCC0AF",
+          "focused": "#365F71"
+        },
+        "status": {
+          "success": "#456132",
+          "warning": "#735419",
+          "error": "#903F3A"
+        },
+        "ui": {
+          "comment": "#783817",
+          "symbol": "#305D69",
+          "gradient": [
+            "#884A28",
+            "#844C66",
+            "#365F71"
+          ]
+        }
+      },
+      "Cappulune Cappuccino Dark": {
+        "name": "Cappulune Cappuccino Dark",
+        "type": "custom",
+        "background": {
+          "primary": "#342A29",
+          "diff": {
+            "added": "#4C483D",
+            "removed": "#513D3B"
+          }
+        },
+        "text": {
+          "primary": "#F1DFD2",
+          "secondary": "#D6BAB0",
+          "link": "#96C8DB",
+          "accent": "#EBB081"
+        },
+        "border": {
+          "default": "#504641",
+          "focused": "#96C8DB"
+        },
+        "status": {
+          "success": "#B8CE99",
+          "warning": "#DBC28E",
+          "error": "#D7938F"
+        },
+        "ui": {
+          "comment": "#DAAD93",
+          "symbol": "#BBBDC9",
+          "gradient": [
+            "#EBB081",
+            "#E6A4BC",
+            "#96C8DB"
+          ]
+        }
+      },
+      "Cappulune Dirty": {
+        "name": "Cappulune Dirty",
         "type": "custom",
         "background": {
           "primary": "#37302D",

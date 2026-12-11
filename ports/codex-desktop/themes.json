@@ -5,15 +5,20 @@
     "foam": {
       "name": "Cappulune Foam",
       "mode": "light",
-      "theme": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"theme\":{\"accent\":\"#206574\",\"contrast\":45,\"fonts\":{\"code\":null,\"ui\":null},\"ink\":\"#43362E\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#566734\",\"diffRemoved\":\"#9A4542\",\"skill\":\"#824768\"},\"surface\":\"#F1EAE1\"},\"variant\":\"light\"}"
+      "theme": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"theme\":{\"accent\":\"#395E70\",\"contrast\":45,\"fonts\":{\"code\":null,\"ui\":null},\"ink\":\"#403434\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#456132\",\"diffRemoved\":\"#903F3A\",\"skill\":\"#814C65\"},\"surface\":\"#E8E0DC\"},\"variant\":\"light\"}"
     },
-    "dirty-light": {
-      "name": "Cappulune Dirty Light",
+    "cappuccino-light": {
+      "name": "Cappulune Cappuccino Light",
       "mode": "light",
-      "theme": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"theme\":{\"accent\":\"#195B6A\",\"contrast\":45,\"fonts\":{\"code\":null,\"ui\":null},\"ink\":\"#3A2D25\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#456132\",\"diffRemoved\":\"#903F3A\",\"skill\":\"#793E65\"},\"surface\":\"#E6DDD1\"},\"variant\":\"light\"}"
+      "theme": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"theme\":{\"accent\":\"#365F71\",\"contrast\":45,\"fonts\":{\"code\":null,\"ui\":null},\"ink\":\"#3C302B\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#456132\",\"diffRemoved\":\"#903F3A\",\"skill\":\"#844C66\"},\"surface\":\"#E8DCCD\"},\"variant\":\"light\"}"
     },
-    "dirty-dark": {
-      "name": "Cappulune Dirty Dark",
+    "cappuccino-dark": {
+      "name": "Cappulune Cappuccino Dark",
+      "mode": "dark",
+      "theme": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"theme\":{\"accent\":\"#96C8DB\",\"contrast\":60,\"fonts\":{\"code\":null,\"ui\":null},\"ink\":\"#F1DFD2\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#B8CE99\",\"diffRemoved\":\"#D7938F\",\"skill\":\"#E6A4BC\"},\"surface\":\"#342A29\"},\"variant\":\"dark\"}"
+    },
+    "dirty": {
+      "name": "Cappulune Dirty",
       "mode": "dark",
       "theme": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"theme\":{\"accent\":\"#7DCBBE\",\"contrast\":60,\"fonts\":{\"code\":null,\"ui\":null},\"ink\":\"#EAE3DB\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#AEC590\",\"diffRemoved\":\"#D7938F\",\"skill\":\"#D8A0C2\"},\"surface\":\"#37302D\"},\"variant\":\"dark\"}"
     },

@@ -1,0 +1,41 @@
+{
+  "ui": {
+    "customThemes": {
+      "Cappulune Cappuccino Light": {
+        "name": "Cappulune Cappuccino Light",
+        "type": "custom",
+        "background": {
+          "primary": "#E8DCCD",
+          "diff": {
+            "added": "#D1CBB7",
+            "removed": "#DCC6B8"
+          }
+        },
+        "text": {
+          "primary": "#3C302B",
+          "secondary": "#66574F",
+          "link": "#365F71",
+          "accent": "#884A28"
+        },
+        "border": {
+          "default": "#CCC0AF",
+          "focused": "#365F71"
+        },
+        "status": {
+          "success": "#456132",
+          "warning": "#735419",
+          "error": "#903F3A"
+        },
+        "ui": {
+          "comment": "#783817",
+          "symbol": "#305D69",
+          "gradient": [
+            "#884A28",
+            "#844C66",
+            "#365F71"
+          ]
+        }
+      }
+    }
+  }
+}

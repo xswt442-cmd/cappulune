@@ -2,7 +2,7 @@
   "name": "cappulune",
   "displayName": "Cappulune",
   "description": "Warm coffee-inspired color themes.",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "publisher": "xswt",
   "license": "MIT",
   "engines": {
@@ -23,14 +23,19 @@
         "path": "./themes/foam-color-theme.json"
       },
       {
-        "label": "Cappulune Dirty Light",
+        "label": "Cappulune Cappuccino Light",
         "uiTheme": "vs",
-        "path": "./themes/dirty-light-color-theme.json"
+        "path": "./themes/cappuccino-light-color-theme.json"
       },
       {
-        "label": "Cappulune Dirty Dark",
+        "label": "Cappulune Cappuccino Dark",
         "uiTheme": "vs-dark",
-        "path": "./themes/dirty-dark-color-theme.json"
+        "path": "./themes/cappuccino-dark-color-theme.json"
+      },
+      {
+        "label": "Cappulune Dirty",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dirty-color-theme.json"
       },
       {
         "label": "Cappulune Lungo",

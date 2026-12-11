@@ -5,8 +5,9 @@ Codex Desktop 可以直接导入主题串，不需要安装扩展。
 | 风味 | 变体 | 文件 |
 | --- | --- | --- |
 | Foam | 浅色 | [foam.txt](foam.txt) |
-| Dirty Light | 浅色 | [dirty-light.txt](dirty-light.txt) |
-| Dirty Dark | 深色 | [dirty-dark.txt](dirty-dark.txt) |
+| Cappuccino Light | 浅色 | [cappuccino-light.txt](cappuccino-light.txt) |
+| Cappuccino Dark | 深色 | [cappuccino-dark.txt](cappuccino-dark.txt) |
+| Dirty | 深色 | [dirty.txt](dirty.txt) |
 | Lungo | 深色 | [lungo.txt](lungo.txt) |
 | Espresso | 深色 | [espresso.txt](espresso.txt) |
 | Ristretto | 深色 | [ristretto.txt](ristretto.txt) |

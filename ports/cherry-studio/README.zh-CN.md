@@ -5,11 +5,13 @@
 | 风味 | 作用域 | 文件 |
 | --- | --- | --- |
 | Foam | 浅色（`:root`） | [foam.css](foam.css) |
-| Dirty Light | 浅色（`:root`） | [dirty-light.css](dirty-light.css) |
-| Dirty Dark | 深色（`.dark`） | [dirty-dark.css](dirty-dark.css) |
+| Cappuccino Light | 浅色（`:root`） | [cappuccino-light.css](cappuccino-light.css) |
+| Cappuccino Dark | 深色（`.dark`） | [cappuccino-dark.css](cappuccino-dark.css) |
+| Dirty | 深色（`.dark`） | [dirty.css](dirty.css) |
 | Lungo | 深色（`.dark`） | [lungo.css](lungo.css) |
 | Espresso | 深色（`.dark`） | [espresso.css](espresso.css) |
 | Ristretto | 深色（`.dark`） | [ristretto.css](ristretto.css) |
+| Cappuccino 自动配对 | 浅色 + 深色 | [cappulune-cappuccino.css](cappulune-cappuccino.css) |
 | Dirty 自动配对 | 浅色 + 深色 | [cappulune-dirty.css](cappulune-dirty.css) |
 | Foam + Espresso 自动配对 | 浅色 + 深色 | [cappulune-espresso.css](cappulune-espresso.css) |
 

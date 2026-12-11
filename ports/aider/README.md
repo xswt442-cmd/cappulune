@@ -1,12 +1,13 @@
 # Aider
 
-Six YAML color configuration snippets for Aider (`.aider.conf.yml`).
+Seven YAML color configuration snippets for Aider (`.aider.conf.yml`).
 
 | Flavor | Mode | File |
 | --- | --- | --- |
 | Foam | Light | [foam.aider.conf.yml](foam.aider.conf.yml) |
-| Dirty Light | Light | [dirty-light.aider.conf.yml](dirty-light.aider.conf.yml) |
-| Dirty Dark | Dark | [dirty-dark.aider.conf.yml](dirty-dark.aider.conf.yml) |
+| Cappuccino Light | Light | [cappuccino-light.aider.conf.yml](cappuccino-light.aider.conf.yml) |
+| Cappuccino Dark | Dark | [cappuccino-dark.aider.conf.yml](cappuccino-dark.aider.conf.yml) |
+| Dirty | Dark | [dirty.aider.conf.yml](dirty.aider.conf.yml) |
 | Lungo | Dark | [lungo.aider.conf.yml](lungo.aider.conf.yml) |
 | Espresso | Dark | [espresso.aider.conf.yml](espresso.aider.conf.yml) |
 | Ristretto | Dark | [ristretto.aider.conf.yml](ristretto.aider.conf.yml) |

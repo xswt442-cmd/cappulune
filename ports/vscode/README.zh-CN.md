@@ -1,6 +1,6 @@
 # VS Code 主题
 
-六套主题：Foam、Dirty Light、Dirty Dark、Lungo、Espresso 和 Ristretto。
+七套主题：Foam、Cappuccino Light、Cappuccino Dark、Dirty、Lungo、Espresso 和 Ristretto。
 
 ## 从源码试用
 
@@ -20,10 +20,10 @@ code --extensionDevelopmentPath="$PWD/ports/vscode" samples
 
 ## 安装
 
-从 [GitHub 最新发布](https://github.com/xswt442-cmd/cappulune/releases/latest)下载 `cappulune-0.0.3.vsix`。在命令面板中选择 **Extensions: Install from VSIX…**，然后选中下载的文件，也可以运行：
+从 [GitHub 最新发布](https://github.com/xswt442-cmd/cappulune/releases/latest)下载 `cappulune-0.0.5.vsix`。在命令面板中选择 **Extensions: Install from VSIX…**，然后选中下载的文件，也可以运行：
 
 ```sh
-code --install-extension cappulune-0.0.3.vsix
+code --install-extension cappulune-0.0.5.vsix
 ```
 
 打开 **Preferences: Color Theme**，选择一套 Cappulune 主题。

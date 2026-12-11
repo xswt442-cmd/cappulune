@@ -1,7 +1,7 @@
 {
   "name": "cappulune",
-  "version": "0.0.4",
-  "description": "Six coffee-inspired color palettes, available as CSS variables and JSON.",
+  "version": "0.0.5",
+  "description": "Seven coffee-inspired color palettes, available as CSS variables and JSON.",
   "license": "MIT",
   "repository": {
     "type": "git",
