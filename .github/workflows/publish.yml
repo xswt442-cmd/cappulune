@@ -11,7 +11,7 @@ on:
         description: Registry to publish to
         required: true
         type: choice
-        options: [marketplace, npm]
+        options: [marketplace, open-vsx, npm]
 
 permissions:
   contents: read
@@ -55,6 +55,14 @@ jobs:
           vsix="cappulune-${RELEASE_TAG#v}.vsix"
           gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$vsix"
           npx --yes @vscode/vsce@4.1.1 publish --oidc --packagePath "$vsix"
+      - name: Publish to Open VSX
+        if: inputs.registry == 'open-vsx'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          vsix="cappulune-${RELEASE_TAG#v}.vsix"
+          gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$vsix"
+          npx --yes ovsx publish "$vsix"
       - name: Publish to npm
         if: inputs.registry == 'npm'
         run: |
