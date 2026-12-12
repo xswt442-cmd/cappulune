@@ -20,7 +20,13 @@ code --extensionDevelopmentPath="$PWD/ports/vscode" samples
 
 ## 安装
 
-从 [GitHub 最新发布](https://github.com/xswt442-cmd/cappulune/releases/latest)下载 `cappulune-0.0.5.vsix`。在命令面板中选择 **Extensions: Install from VSIX…**，然后选中下载的文件，也可以运行：
+从 [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=xswt.cappulune) 安装 **Cappulune**；在 Cursor、Windsurf、Kiro、VSCodium 等 VS Code 系 IDE 中可从 [Open VSX](https://open-vsx.org/extension/xswt/cappulune) 安装。在扩展面板搜索 “Cappulune”，或运行：
+
+```sh
+code --install-extension xswt.cappulune
+```
+
+需要安装指定版本时，从 [GitHub 最新发布](https://github.com/xswt442-cmd/cappulune/releases/latest)下载 `cappulune-0.0.5.vsix`。在命令面板中选择 **Extensions: Install from VSIX…**，然后选中下载的文件，也可以运行：
 
 ```sh
 code --install-extension cappulune-0.0.5.vsix

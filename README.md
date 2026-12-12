@@ -42,7 +42,7 @@ Six flavors, seven variants. Cappuccino comes in light and dark; `Dirty` is a se
 
 | Platform | Usage |
 | --- | --- |
-| [VS Code](ports/vscode/) | Install the VSIX from the [latest release](https://github.com/xswt442-cmd/cappulune/releases/latest) (also works in Cursor, Windsurf, Kiro and other VS Code forks) |
+| [VS Code](ports/vscode/) | Install from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=xswt.cappulune) or [Open VSX](https://open-vsx.org/extension/xswt/cappulune) (Cursor, Windsurf, Kiro and other VS Code forks), or use the VSIX from the [latest release](https://github.com/xswt442-cmd/cappulune/releases/latest) |
 | [Zed](ports/zed/) | Copy `cappulune.json` into `~/.config/zed/themes/` |
 | [Codex Desktop](ports/codex-desktop/) | Import the matching theme string in Settings → Appearance |
 | [Codex CLI](ports/codex-cli/) | Seven code and diff themes available through `/theme` |

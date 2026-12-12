@@ -42,7 +42,7 @@
 
 | 平台 | 使用方式 |
 | --- | --- |
-| [VS Code](ports/vscode/) | 从[最新发布](https://github.com/xswt442-cmd/cappulune/releases/latest)下载并安装 VSIX（同样兼容 Cursor、Windsurf、Kiro 等 VS Code 系 IDE） |
+| [VS Code](ports/vscode/) | 从 [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=xswt.cappulune) 或 [Open VSX](https://open-vsx.org/extension/xswt/cappulune)（Cursor、Windsurf、Kiro 等 VS Code 系 IDE）安装，也可从[最新发布](https://github.com/xswt442-cmd/cappulune/releases/latest)下载 VSIX |
 | [Zed](ports/zed/) | 将 `cappulune.json` 复制到 `~/.config/zed/themes/` |
 | [Codex Desktop](ports/codex-desktop/) | 在 Settings → Appearance 中导入对应主题串 |
 | [Codex CLI](ports/codex-cli/) | 七套代码块和 diff 高亮主题，通过 `/theme` 选择 |

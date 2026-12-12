@@ -20,7 +20,13 @@ In the Extension Development Host, open **Preferences: Color Theme** (Ctrl+K Ctr
 
 ## Install
 
-Download `cappulune-0.0.5.vsix` from the [latest GitHub release](https://github.com/xswt442-cmd/cappulune/releases/latest). In the Command Palette, choose **Extensions: Install from VSIX…** and select the file, or run:
+Install **Cappulune** from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=xswt.cappulune), or from [Open VSX](https://open-vsx.org/extension/xswt/cappulune) in Cursor, Windsurf, Kiro, VSCodium and other VS Code forks. Search for "Cappulune" in the Extensions view, or run:
+
+```sh
+code --install-extension xswt.cappulune
+```
+
+To install a specific build, download `cappulune-0.0.5.vsix` from the [latest GitHub release](https://github.com/xswt442-cmd/cappulune/releases/latest). In the Command Palette, choose **Extensions: Install from VSIX…** and select the file, or run:
 
 ```sh
 code --install-extension cappulune-0.0.5.vsix
