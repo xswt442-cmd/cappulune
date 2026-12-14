@@ -4,6 +4,7 @@ Cappulune is a design project with a small amount of supporting code. Add infras
 
 - Keep personal paths, machine-specific scripts, credentials, temporary experiments and agent logs out of tracked files. Portable project scripts are welcome.
 - Describe actual designs and supported features. Keep approved colors and brand assets intact unless the maintainer approves a change.
+- Keep the approved artwork in `logo/` with one English README. Matching visual sets use the same 64, 256 and 1024 px PNG names. Use the 1024 px file as the source for new sizes and inspect transparency and small-size clarity before replacing an asset.
 - Documentation should help its reader. No mandatory hierarchy, translations, section counts or prose linting.
 - Use small Conventional Commits. Direct pushes to main or dev are allowed when authorized; pull requests are optional.
 - Changelog entries describe meaningful user-visible changes under **What's Changed**. Use an optional **A Closer Look**, screenshots, compatibility notes or other headings when useful. No mandatory Added/Fixed/Improved categories.
